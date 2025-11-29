@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "publication_name": "Bakersfield Californian",
+    "issue_date": "1937-08-31",
+    "page_number": "14",
+    "source_file": "scans\\bakersfield-californian-aug-31-1937-p-14.png",
+    "pipeline_version": "0.1.0",
+    "preprocessing": {
+      "input_file": "scans\\bakersfield-californian-aug-31-1937-p-14.png",
+      "output_file": "outputs\\intermediate\\preprocessed\\bakersfield-californian-aug-31-1937-p-14-preprocessed.png",
+      "original_shape": [
+        9647,
+        7294
+      ],
+      "deskew_angle_degrees": 89.64681243896484,
+      "steps": [
+        "grayscale",
+        "median_blur",
+        "adaptive_threshold",
+        "deskew"
+      ]
+    },
+    "ocr": {
+      "psm": 4,
+      "oem": 1,
+      "tsv_file": "outputs\\intermediate\\tsv\\bakersfield-californian-aug-31-1937-p-14-ocr.tsv"
+    }
+  },
+  "full_text": "AONE AO a LARA arr ae ene noe _ _ \u2014 EE eee\nar \u00a2 7 \u00bb \u201ca e\nFt awl 1 = to teh 8 ent tw he (mse e (= & : yo Paies = e id (eee a@e & \u2018 -~ . . aouw=rs . RTWHeE Beotecoocsta GsSLES THLLTEL Mowe \u00a9 co Peer erceceectans True A ee femme te : see . . fSeo5 wey EF EBs\u00b0se Zo c -eeetecet S2otetcaecrec che te \u2014~Ce\u00a2 \u201c4 Cc = \u00a2 eee ere . beCrascce acai yer \u2019 erttecque .\u2014 Lom . anYf\u00a3> CF 2\u00b055 taiwck c\u00e9y = SE 7 sete eeHESesege CFCS e ela lL st ese cee xfs w~fckRrstend Caren 3) e's cc 6 Bereta = CemMcere TELL , fas MEET ebhTeEe Ss tA ChSe yoo +t wf we eme . \u2018 [3 eo en\u00a5o BE ZIM UMHS Peat Ho sah SeoSs>SS contexte tescaee er ae MV\" So* Tex > oveft sp, CStSS EXE SE S ECESE \u20ac SSeS EES CES MISS SC ESSET EZ EST ELESTS SCRE EWETE \u00a9 OSLEE. EE \u00a2g ust ere so Ve pean es \u201cEF LEGEL LAE; STS Peep Sse tre ych tess AES Sut EeRCem REL es ot Fessete\u00e9\u2122 \u201cS a OO ee 9 CET WSL OM, SECT ES C&EN EE sfc\u201d 3 \u00ab \u201c wee nn nem MESES e =a Fo Fa Se eb \u20142 Ce lim SE D> Pye 5 Socks ETHEL STS CT heh EG te ad Nao i 3 aac <= ct Y\u00a5 \u2122 the, be ~eos coctcKs age Cte > = - Pad mDensfcctee oe Ser \u2014 1k : Cyt = ar ee . a \u201cve . . = = . tee lE sae 2 ge g\u00a2 Sebo bE es cecersge 260tS Eebs Yee esEToese hu tye te-. Che, GS F 5 Cube < te \u00a2 \u00a2 2mec eee a epaetecsy chat... mB peocrae pokseebe cow choos GleGeG ceca cect CT RR SW Se gus OC ko keg S24 Boece E \u00a9 ne eo af eee HQ SESTaSEts eg pian ee MER SAKST see teas Fe \u00bb = EBaae ~~ <9 mage Cert eWem TECK S Bae Mi uv los, Ones eos 6 te. < ~ % = ~ c @ =< 7c SseecrseyoZirek.e7e Leet wet cf irus Mec REci\u00a2o wee eter ea ~~ EeexeErale zx 2 <. \u20ac cy weg ate Ease SeEtow = ees : : ZBeo 22 tccursckse Sle ct ZorStr.esiv, Naftrete . ute te \u00a9 , EE Bef Cesulsiudarvs (ine 2&iF ti . . mee > E\u201cStTE, KEES EE SN eV awe CE gsc k EC asses (Ebsco ceet \u201c Ofe*e \u00ab\u00a9 GE EX GES aan) =a: ae. = = ry ; : = . en rs Lous = BSErECTSELEEOEEL, 4,5 = =i ess < \u00e9 ee ESSgeSseces ~Steen EES Fe gikeke . REtES. ~ EF EE 2E8. Sem he ra et ots aay f ha ae t ~~ Foal te. me) em me \u2019 ~ ~ ~r 4 \u2014 \u00abeo ~\u201d oe - = yor. ECcky A-FTS - o> ; fer \u2018 aerbkye rata oe fe ae wy <= aia\u201d \"SP St STS see STs SEEe EtTSEF eB eSSS eee ek ec scres Eel ele -\u00a3 Sy Geter\u2019 = EET s 078 ayant r See eT = cc s ~ cm So ccs er <c we i a Saeed om Ms ww \u2014 wu an one Paes site ed =-2 = Svcs ers urs Ny \u201c c-\u2014 ee _\u2014 Seg SmECE aw ovine a re pres mews = = = = --=S Seas, fac scents? vk = wee . CH SeH = *-+2tstet- sc ES fee uence sy Zoe = nm ; ~ 2% = = SEE = SSSR S2EeSuE SSEELO (Ete Ete ecac , geetfe le -OLO GSE EESE ZT ET EGSacS. an = : S = ~ NO* Cost ySste A FrIEtoee ==<aT C= Oe COSy se =o Cwetrnes \u2014 5: ebeSt ese Seek SSSb er Siete Sie cei ssigi = cEEe REC ESI ETSY ZO SO weee S He LG cee SACK SERRA CEE SHC RTE FE PEG et BO ws FS, mew toteki eS De Cle cP TEC, < ce 2 eee - eo Zee Tw Ps SCREPSELE ATO St STV 2H Teac el (Ss SST ofc, -ce \u00a9 \"\u201cSSitoals \"=e, BRwOGS jct71ocu Rem tem oe cee Ee Ce - . Sina ae & eo ba call is eoepl2e,s aavnre te ~~. = = Bp Efeker Ef a) = fee weecTe EE bee Caer ere Sef Se ee ee ct rte sg oct ek SU Eot reese Cereec te, eb cepa Eg ERE SESE ES UU se cc esis ete cs Te etre szelsl es Eek ick tzr ys WDEear QT EGE = ed mA a tz ec TORRES, cave ree SEF E Les ete =i3 ces te Erly,JsTors eee SEG 2 ST STITT: ane S2en Seteee HR Sbeytstiec iyi ste TIPetraR De ES, setotrat! Qczec oa .t = SrkLetencs = et Toe et oe StyrSscleke ett tli\u201c eir-ene SEEGTESATS GE ta0- zee wR c= aie = Slee sate. oe - v oe : 23 SCCm CLM Reerrt esbeciznkg Fi \u201cOCCEZrT_SOG Term cy zie Sess: qekkn \u201cOU staetcevs SM ESAZSTIE ZS TEEREL RET CETL ZS. LMS ETT ee TEs =o) = E Sete See 7, SStene TTS eo Vt zien Slate ot c2cw. as ~ em pind TS : \u2014 wee Mo OS oo padbed \u00ab ot 8 wT sce S sat = - ~_ 3: oad f7 \u201coe -= aed > 22505 rs = x = cesa e222 EBEtAZTFELIE Bekergtet sta fassc %geeet tS tk Tacat -cus \u2018 7\u201d woiworee te MQ SST Stet Sc es, oe se 2ehegcem\u00e9e ct mG ee es v 4 aetna = ae =v Re cas: TV eVsR ese ose ez Ge TS eNeger I eaieciaa ml ity $ SE eheres SrESCe Sn tC SStC cen les Seri vSryseEer scsi Be CU ase _\u2014_\u2014 tr er \u2014 ~~ -_\u2014 . : _ - ~ = \u2014 = \u2014 - - na. roe =m 4 hm eo teow ee te te tee qt ma ~ tm tae qe , = - ae = mE CE Ew Fae NE EVE SE CEE RSS =F eave * ON He ~ S SDAP RTS TLS .F AG of =~ st wee co Reo . . -- . ~ = - eee STEALS LE ESEP CHKE CEST SE fay Beli cenit TL2in : a < MLAB AIA 2 gies tees ser see semee sos pan ct Taeowoy erst nruss ch ot: = > =~ BaASR S-ey Ate e=st.s : SEMI Ti aD TS ECTEZSZ = 27. > = as sxt\u00b0ssta7 re s-s Orsaanetics So T SESE ZSALET SLE Les es we PCT ITH SEES MTT TSE Soe oR aes re arc th hr pe geceh ete Poy bSESAT HOKE CL eg ESS CER HX, Frcklste\"s7 Slaves = Hes ty c WS \u20ac22 SlLLSMe a,E cS * ESS lil k Oe 3 es 2 ge SESSLEELSESTETS EEE ECESSEsC ESERSS* Eco Sek Tissetss SEETES (tHSECS EELS ay RCE eS Cen S ae, SY met we Le TF, fe Te ticvrsa oo mer a = BAv.wT ere SETS, BMS mee \u2014 ee n \u201c zx Tad ~ OS ertenru wus. = t = - 6 be nm ~*~ Vow Cee Ie eee nea oe a ate Ageos ~ TENS 2% Cem ere cos\u201d Se Et Mn, CBee te oheTsS SZ fk (eo) o Wd SPaer ee tiurs? gf41tD Ae ran eo oe Co = unt esi meres iat = a ea Fer srtt rae Eersce BE : ena fa = 4 2S 22 Pr eo . Toe SS Tt es shy = S r= . #S SI em tS. cher ct EF LIEe = Wrest e = Lote ToT eT Bt cot, Ze DAC SkeY TA + USER ESE Tee Vee ects 2 t=. Lt ywerU Se7 nat Ye ots wSL th SSC LSE Scare ercrrteenc\u201d \u2014 Ze = Cw zs = Cc ce 42 & crs woute TES \u00a5. ~~ % ae LA Ic wc eorv7et tise: ZEETS Da\n~\u2014 oo = ~ \u2018= con _\u2014 st\nES eves c ~ a 98 ee = =. _ = 2 be ee o7msatain: eG yz\u00bb -- eK oe \u201c=~ - _= = . -~ wre = a= =~rwoer - efute Ste ss . s<\u00a2 > \u2014_ - * ~~ ae bas = z Focus er raorrtonl.ltis, te 72 = \u201d- \u2014_\u2014 = tied ~ - = ee tare Cz ere errr Ss : IYstn. Set ve pRB 7 eat lS ft 2. 4 to 7 = FSLSL FL ec ESee F ee \u201cas ~ ~ -~ i& \u2014 te aw we we oo a oe & yc : a -~% = a mv o.= * = isa e\u00a3s= ro) ~~ = eed i~ Pa \u2014 es ray sa7 ~~ eo maw - =< ae - # ~ ~ = x +S =. - ns 2. -s mL - 2 a oF ~ : ~~ - -<- wm Ss - = =m > .7 Zt ind Os= _ wet aN . \u00a5 ~ +, L . . _\u2014_ ad z a: a = = ~ 3 - - 2 Loe TR oe tpt oe \u2014\"~ a . . - . =~ P a -\u2014\u2014_ -~rI--~ . \u201c=m: fon Te : < - SERBMS LES LSM RYH SSMS REL ST Se eG eS ye wre? DoT a: yr: : . TWiT > ak wie kbs ATS OSI\u00a3T EO Lt See TEEVE LVS TT \u2014\u2014\u2014 = err at se ols 2. Sa A one ba < 2 : =>--\u2014-- i a ne aor ey ar ane 7 nen . o> = =~ - \u201cig sere Ll tk Se - so \u00b0 m\u2014\u2014tis reste -ae SOCERS STUDS Sstvasatiez A Bae titzi Sts TEtea2 ivr liga 22 tle te Tet TTL ett te EG te SIT e tb. fc ie pg Set SG TET IME aE \u2014 Vee eee Ree ee ee Me Le - 5st te ie t= Ss oth UDC TM EET UCL ET att Ve \u00b0 \u2018ex ee i aaa (oo ET aS Ro BOR Feed . ~ een eee ee _ LST . zm! . ; = -=: Sen Me eT st claactt ante enieth +2 SD 282 OS lt tae : waite ine 4 amv ant ae rere =-\u2014F wo \u201d x =e The OS o\nof\u00e9 mes x ment eo : = : 7 = -= -* 7s ~~ o> =: \u201cners os - sTs-aft- - TL te sort mere te Fe : - = aiTe cae TH > = mee -eTmml.he > 77. nae, wwhoe eo Tae Ne He Cemwei reese we me ~ &4N EK \u2014\u2014_\u2014\u2014 rer eee ~- a7 ~ eo toZaTtTIUunas ToSTrese FSi ret ifs Toews tes mise c= = ce es Titre FTES IES - A ad ee ee ee a a See a a a a a CO Ae me rece a a oe A ea a eS tle ee tee ee eee",
+  "blocks": [
+    {
+      "id": "block-2",
+      "block_num": 2,
+      "text": "ar \u00a2 7 \u00bb \u201ca e",
+      "bbox": {
+        "left": 888,
+        "top": 1357,
+        "width": 4801,
+        "height": 25
+      },
+      "avg_char_height": 16.5,
+      "ocr_confidence": 60.166666666666664,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 1
+    },
+    {
+      "id": "block-27",
+      "block_num": 27,
+      "text": "Ft awl 1 = to teh 8 ent tw he (mse e (= & : yo Paies = e id (eee a@e & \u2018 -~ . . aouw=rs . RTWHeE Beotecoocsta GsSLES THLLTEL Mowe \u00a9 co Peer erceceectans True A ee femme te : see . . fSeo5 wey EF EBs\u00b0se Zo c -eeetecet S2otetcaecrec che te \u2014~Ce\u00a2 \u201c4 Cc = \u00a2 eee ere . beCrascce acai yer \u2019 erttecque .\u2014 Lom . anYf\u00a3> CF 2\u00b055 taiwck c\u00e9y = SE 7 sete eeHESesege CFCS e ela lL st ese cee xfs w~fckRrstend Caren 3) e's cc 6 Bereta = CemMcere TELL , fas MEET ebhTeEe Ss tA ChSe yoo +t wf we eme . \u2018 [3 eo en\u00a5o BE ZIM UMHS Peat Ho sah SeoSs>SS contexte tescaee er ae MV\" So* Tex > oveft sp, CStSS EXE SE S ECESE \u20ac SSeS EES CES MISS SC ESSET EZ EST ELESTS SCRE EWETE \u00a9 OSLEE. EE \u00a2g ust ere so Ve pean es \u201cEF LEGEL LAE; STS Peep Sse tre ych tess AES Sut EeRCem REL es ot Fessete\u00e9\u2122 \u201cS a OO ee 9 CET WSL OM, SECT ES C&EN EE sfc\u201d 3 \u00ab \u201c wee nn nem MESES e =a Fo Fa Se eb \u20142 Ce lim SE D> Pye 5 Socks ETHEL STS CT heh EG te ad Nao i 3 aac <= ct Y\u00a5 \u2122 the, be ~eos coctcKs age Cte > = - Pad mDensfcctee oe Ser \u2014 1k : Cyt = ar ee . a \u201cve . . = = . tee lE sae 2 ge g\u00a2 Sebo bE es cecersge 260tS Eebs Yee esEToese hu tye te-. Che, GS F 5 Cube < te \u00a2 \u00a2 2mec eee a epaetecsy chat... mB peocrae pokseebe cow choos GleGeG ceca cect CT RR SW Se gus OC ko keg S24 Boece E \u00a9 ne eo af eee HQ SESTaSEts eg pian ee MER SAKST see teas Fe \u00bb = EBaae ~~ <9 mage Cert eWem TECK S Bae Mi uv los, Ones eos 6 te. < ~ % = ~ c @ =< 7c SseecrseyoZirek.e7e Leet wet cf irus Mec REci\u00a2o wee eter ea ~~ EeexeErale zx 2 <. \u20ac cy weg ate Ease SeEtow = ees : : ZBeo 22 tccursckse Sle ct ZorStr.esiv, Naftrete . ute te \u00a9 , EE Bef Cesulsiudarvs (ine 2&iF ti . . mee > E\u201cStTE, KEES EE SN eV awe CE gsc k EC asses (Ebsco ceet \u201c Ofe*e \u00ab\u00a9 GE EX GES aan) =a: ae. = = ry ; : = . en rs Lous = BSErECTSELEEOEEL, 4,5 = =i ess < \u00e9 ee ESSgeSseces ~Steen EES Fe gikeke . REtES. ~ EF EE 2E8. Sem he ra et ots aay f ha ae t ~~ Foal te. me) em me \u2019 ~ ~ ~r 4 \u2014 \u00abeo ~\u201d oe - = yor. ECcky A-FTS - o> ; fer \u2018 aerbkye rata oe fe ae wy <= aia\u201d \"SP St STS see STs SEEe EtTSEF eB eSSS eee ek ec scres Eel ele -\u00a3 Sy Geter\u2019 = EET s 078 ayant r See eT = cc s ~ cm So ccs er <c we i a Saeed om Ms ww \u2014 wu an one Paes site ed =-2 = Svcs ers urs Ny \u201c c-\u2014 ee _\u2014 Seg SmECE aw ovine a re pres mews = = = = --=S Seas, fac scents? vk = wee . CH SeH = *-+2tstet- sc ES fee uence sy Zoe = nm ; ~ 2% = = SEE = SSSR S2EeSuE SSEELO (Ete Ete ecac , geetfe le -OLO GSE EESE ZT ET EGSacS. an = : S = ~ NO* Cost ySste A FrIEtoee ==<aT C= Oe COSy se =o Cwetrnes \u2014 5: ebeSt ese Seek SSSb er Siete Sie cei ssigi = cEEe REC ESI ETSY ZO SO weee S He LG cee SACK SERRA CEE SHC RTE FE PEG et BO ws FS, mew toteki eS De Cle cP TEC, < ce 2 eee - eo Zee Tw Ps SCREPSELE ATO St STV 2H Teac el (Ss SST ofc, -ce \u00a9 \"\u201cSSitoals \"=e, BRwOGS jct71ocu Rem tem oe cee Ee Ce - . Sina ae & eo ba call is eoepl2e,s aavnre te ~~. = = Bp Efeker Ef a) = fee weecTe EE bee Caer ere Sef Se ee ee ct rte sg oct ek SU Eot reese Cereec te, eb cepa Eg ERE SESE ES UU se cc esis ete cs Te etre szelsl es Eek ick tzr ys WDEear QT EGE = ed mA a tz ec TORRES, cave ree SEF E Les ete =i3 ces te Erly,JsTors eee SEG 2 ST STITT: ane S2en Seteee HR Sbeytstiec iyi ste TIPetraR De ES, setotrat! Qczec oa .t = SrkLetencs = et Toe et oe StyrSscleke ett tli\u201c eir-ene SEEGTESATS GE ta0- zee wR c= aie = Slee sate. oe - v oe : 23 SCCm CLM Reerrt esbeciznkg Fi \u201cOCCEZrT_SOG Term cy zie Sess: qekkn \u201cOU staetcevs SM ESAZSTIE ZS TEEREL RET CETL ZS. LMS ETT ee TEs =o) = E Sete See 7, SStene TTS eo Vt zien Slate ot c2cw. as ~ em pind TS : \u2014 wee Mo OS oo padbed \u00ab ot 8 wT sce S sat = - ~_ 3: oad f7 \u201coe -= aed > 22505 rs = x = cesa e222 EBEtAZTFELIE Bekergtet sta fassc %geeet tS tk Tacat -cus \u2018 7\u201d woiworee te MQ SST Stet Sc es, oe se 2ehegcem\u00e9e ct mG ee es v 4 aetna = ae =v Re cas: TV eVsR ese ose ez Ge TS eNeger I eaieciaa ml ity $ SE eheres SrESCe Sn tC SStC cen les Seri vSryseEer scsi Be CU ase _\u2014_\u2014 tr er \u2014 ~~ -_\u2014 . : _ - ~ = \u2014 = \u2014 - - na. roe =m 4 hm eo teow ee te te tee qt ma ~ tm tae qe , = - ae = mE CE Ew Fae NE EVE SE CEE RSS =F eave * ON He ~ S SDAP RTS TLS .F AG of =~ st wee co Reo . . -- . ~ = - eee STEALS LE ESEP CHKE CEST SE fay Beli cenit TL2in : a < MLAB AIA 2 gies tees ser see semee sos pan ct Taeowoy erst nruss ch ot: = > =~ BaASR S-ey Ate e=st.s : SEMI Ti aD TS ECTEZSZ = 27. > = as sxt\u00b0ssta7 re s-s Orsaanetics So T SESE ZSALET SLE Les es we PCT ITH SEES MTT TSE Soe oR aes re arc th hr pe geceh ete Poy bSESAT HOKE CL eg ESS CER HX, Frcklste\"s7 Slaves = Hes ty c WS \u20ac22 SlLLSMe a,E cS * ESS lil k Oe 3 es 2 ge SESSLEELSESTETS EEE ECESSEsC ESERSS* Eco Sek Tissetss SEETES (tHSECS EELS ay RCE eS Cen S ae, SY met we Le TF, fe Te ticvrsa oo mer a = BAv.wT ere SETS, BMS mee \u2014 ee n \u201c zx Tad ~ OS ertenru wus. = t = - 6 be nm ~*~ Vow Cee Ie eee nea oe a ate Ageos ~ TENS 2% Cem ere cos\u201d Se Et Mn, CBee te oheTsS SZ fk (eo) o Wd SPaer ee tiurs? gf41tD Ae ran eo oe Co = unt esi meres iat = a ea Fer srtt rae Eersce BE : ena fa = 4 2S 22 Pr eo . Toe SS Tt es shy = S r= . #S SI em tS. cher ct EF LIEe = Wrest e = Lote ToT eT Bt cot, Ze DAC SkeY TA + USER ESE Tee Vee ects 2 t=. Lt ywerU Se7 nat Ye ots wSL th SSC LSE Scare ercrrteenc\u201d \u2014 Ze = Cw zs = Cc ce 42 & crs woute TES \u00a5. ~~ % ae LA Ic wc eorv7et tise: ZEETS Da",
+      "bbox": {
+        "left": 0,
+        "top": 1406,
+        "width": 7294,
+        "height": 1274
+      },
+      "avg_char_height": 24.752860411899313,
+      "ocr_confidence": 25.386727688787186,
+      "column": 1,
+      "role": "penalty",
+      "role_confidence": 0.75,
+      "reading_order": 2
+    },
+    {
+      "id": "block-28",
+      "block_num": 28,
+      "text": "~\u2014 oo = ~ \u2018= con _\u2014 st",
+      "bbox": {
+        "left": 4547,
+        "top": 2727,
+        "width": 239,
+        "height": 61
+      },
+      "avg_char_height": 14.125,
+      "ocr_confidence": 46.125,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 3
+    },
+    {
+      "id": "block-35",
+      "block_num": 35,
+      "text": "ES eves c ~ a 98 ee = =. _ = 2 be ee o7msatain: eG yz\u00bb -- eK oe \u201c=~ - _= = . -~ wre = a= =~rwoer - efute Ste ss . s<\u00a2 > \u2014_ - * ~~ ae bas = z Focus er raorrtonl.ltis, te 72 = \u201d- \u2014_\u2014 = tied ~ - = ee tare Cz ere errr Ss : IYstn. Set ve pRB 7 eat lS ft 2. 4 to 7 = FSLSL FL ec ESee F ee \u201cas ~ ~ -~ i& \u2014 te aw we we oo a oe & yc : a -~% = a mv o.= * = isa e\u00a3s= ro) ~~ = eed i~ Pa \u2014 es ray sa7 ~~ eo maw - =< ae - # ~ ~ = x +S =. - ns 2. -s mL - 2 a oF ~ : ~~ - -<- wm Ss - = =m > .7 Zt ind Os= _ wet aN . \u00a5 ~ +, L . . _\u2014_ ad z a: a = = ~ 3 - - 2 Loe TR oe tpt oe \u2014\"~ a . . - . =~ P a -\u2014\u2014_ -~rI--~ . \u201c=m: fon Te : < - SERBMS LES LSM RYH SSMS REL ST Se eG eS ye wre? DoT a: yr: : . TWiT > ak wie kbs ATS OSI\u00a3T EO Lt See TEEVE LVS TT \u2014\u2014\u2014 = err at se ols 2. Sa A one ba < 2 : =>--\u2014-- i a ne aor ey ar ane 7 nen . o> = =~ - \u201cig sere Ll tk Se - so \u00b0 m\u2014\u2014tis reste -ae SOCERS STUDS Sstvasatiez A Bae titzi Sts TEtea2 ivr liga 22 tle te Tet TTL ett te EG te SIT e tb. fc ie pg Set SG TET IME aE \u2014 Vee eee Ree ee ee Me Le - 5st te ie t= Ss oth UDC TM EET UCL ET att Ve \u00b0 \u2018ex ee i aaa (oo ET aS Ro BOR Feed . ~ een eee ee _ LST . zm! . ; = -=: Sen Me eT st claactt ante enieth +2 SD 282 OS lt tae : waite ine 4 amv ant ae rere =-\u2014F wo \u201d x =e The OS o",
+      "bbox": {
+        "left": 0,
+        "top": 3198,
+        "width": 6733,
+        "height": 942
+      },
+      "avg_char_height": 17.84656084656085,
+      "ocr_confidence": 29.06084656084656,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 4
+    },
+    {
+      "id": "block-43",
+      "block_num": 43,
+      "text": "of\u00e9 mes x ment eo : = : 7 = -= -* 7s ~~ o> =: \u201cners os - sTs-aft- - TL te sort mere te Fe : - = aiTe cae TH > = mee -eTmml.he > 77. nae, wwhoe eo Tae Ne He Cemwei reese we me ~ &4N EK \u2014\u2014_\u2014\u2014 rer eee ~- a7 ~ eo toZaTtTIUunas ToSTrese FSi ret ifs Toews tes mise c= = ce es Titre FTES IES - A ad ee ee ee a a See a a a a a CO Ae me rece a a oe A ea a eS tle ee tee ee eee",
+      "bbox": {
+        "left": 701,
+        "top": 8289,
+        "width": 6444,
+        "height": 71
+      },
+      "avg_char_height": 17.39423076923077,
+      "ocr_confidence": 29.778846153846153,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 5
+    },
+    {
+      "id": "block-44",
+      "block_num": 44,
+      "text": "AONE AO a LARA arr ae ene noe _ _ \u2014 EE eee",
+      "bbox": {
+        "left": 0,
+        "top": 8403,
+        "width": 3593,
+        "height": 44
+      },
+      "avg_char_height": 29.153846153846153,
+      "ocr_confidence": 19.384615384615383,
+      "column": 0,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 0
+    }
+  ],
+  "assets": [],
+  "ordinances": [
+    {
+      "title": null,
+      "sections": [],
+      "penalties": [
+        "Ft awl 1 = to teh 8 ent tw he (mse e (= & : yo Paies = e id (eee a@e & \u2018 -~ . . aouw=rs . RTWHeE Beotecoocsta GsSLES THLLTEL Mowe \u00a9 co Peer erceceectans True A ee femme te : see . . fSeo5 wey EF EBs\u00b0se Zo c -eeetecet S2otetcaecrec che te \u2014~Ce\u00a2 \u201c4 Cc = \u00a2 eee ere . beCrascce acai yer \u2019 erttecque .\u2014 Lom . anYf\u00a3> CF 2\u00b055 taiwck c\u00e9y = SE 7 sete eeHESesege CFCS e ela lL st ese cee xfs w~fckRrstend Caren 3) e's cc 6 Bereta = CemMcere TELL , fas MEET ebhTeEe Ss tA ChSe yoo +t wf we eme . \u2018 [3 eo en\u00a5o BE ZIM UMHS Peat Ho sah SeoSs>SS contexte tescaee er ae MV\" So* Tex > oveft sp, CStSS EXE SE S ECESE \u20ac SSeS EES CES MISS SC ESSET EZ EST ELESTS SCRE EWETE \u00a9 OSLEE. EE \u00a2g ust ere so Ve pean es \u201cEF LEGEL LAE; STS Peep Sse tre ych tess AES Sut EeRCem REL es ot Fessete\u00e9\u2122 \u201cS a OO ee 9 CET WSL OM, SECT ES C&EN EE sfc\u201d 3 \u00ab \u201c wee nn nem MESES e =a Fo Fa Se eb \u20142 Ce lim SE D> Pye 5 Socks ETHEL STS CT heh EG te ad Nao i 3 aac <= ct Y\u00a5 \u2122 the, be ~eos coctcKs age Cte > = - Pad mDensfcctee oe Ser \u2014 1k : Cyt = ar ee . a \u201cve . . = = . tee lE sae 2 ge g\u00a2 Sebo bE es cecersge 260tS Eebs Yee esEToese hu tye te-. Che, GS F 5 Cube < te \u00a2 \u00a2 2mec eee a epaetecsy chat... mB peocrae pokseebe cow choos GleGeG ceca cect CT RR SW Se gus OC ko keg S24 Boece E \u00a9 ne eo af eee HQ SESTaSEts eg pian ee MER SAKST see teas Fe \u00bb = EBaae ~~ <9 mage Cert eWem TECK S Bae Mi uv los, Ones eos 6 te. < ~ % = ~ c @ =< 7c SseecrseyoZirek.e7e Leet wet cf irus Mec REci\u00a2o wee eter ea ~~ EeexeErale zx 2 <. \u20ac cy weg ate Ease SeEtow = ees : : ZBeo 22 tccursckse Sle ct ZorStr.esiv, Naftrete . ute te \u00a9 , EE Bef Cesulsiudarvs (ine 2&iF ti . . mee > E\u201cStTE, KEES EE SN eV awe CE gsc k EC asses (Ebsco ceet \u201c Ofe*e \u00ab\u00a9 GE EX GES aan) =a: ae. = = ry ; : = . en rs Lous = BSErECTSELEEOEEL, 4,5 = =i ess < \u00e9 ee ESSgeSseces ~Steen EES Fe gikeke . REtES. ~ EF EE 2E8. Sem he ra et ots aay f ha ae t ~~ Foal te. me) em me \u2019 ~ ~ ~r 4 \u2014 \u00abeo ~\u201d oe - = yor. ECcky A-FTS - o> ; fer \u2018 aerbkye rata oe fe ae wy <= aia\u201d \"SP St STS see STs SEEe EtTSEF eB eSSS eee ek ec scres Eel ele -\u00a3 Sy Geter\u2019 = EET s 078 ayant r See eT = cc s ~ cm So ccs er <c we i a Saeed om Ms ww \u2014 wu an one Paes site ed =-2 = Svcs ers urs Ny \u201c c-\u2014 ee _\u2014 Seg SmECE aw ovine a re pres mews = = = = --=S Seas, fac scents? vk = wee . CH SeH = *-+2tstet- sc ES fee uence sy Zoe = nm ; ~ 2% = = SEE = SSSR S2EeSuE SSEELO (Ete Ete ecac , geetfe le -OLO GSE EESE ZT ET EGSacS. an = : S = ~ NO* Cost ySste A FrIEtoee ==<aT C= Oe COSy se =o Cwetrnes \u2014 5: ebeSt ese Seek SSSb er Siete Sie cei ssigi = cEEe REC ESI ETSY ZO SO weee S He LG cee SACK SERRA CEE SHC RTE FE PEG et BO ws FS, mew toteki eS De Cle cP TEC, < ce 2 eee - eo Zee Tw Ps SCREPSELE ATO St STV 2H Teac el (Ss SST ofc, -ce \u00a9 \"\u201cSSitoals \"=e, BRwOGS jct71ocu Rem tem oe cee Ee Ce - . Sina ae & eo ba call is eoepl2e,s aavnre te ~~. = = Bp Efeker Ef a) = fee weecTe EE bee Caer ere Sef Se ee ee ct rte sg oct ek SU Eot reese Cereec te, eb cepa Eg ERE SESE ES UU se cc esis ete cs Te etre szelsl es Eek ick tzr ys WDEear QT EGE = ed mA a tz ec TORRES, cave ree SEF E Les ete =i3 ces te Erly,JsTors eee SEG 2 ST STITT: ane S2en Seteee HR Sbeytstiec iyi ste TIPetraR De ES, setotrat! Qczec oa .t = SrkLetencs = et Toe et oe StyrSscleke ett tli\u201c eir-ene SEEGTESATS GE ta0- zee wR c= aie = Slee sate. oe - v oe : 23 SCCm CLM Reerrt esbeciznkg Fi \u201cOCCEZrT_SOG Term cy zie Sess: qekkn \u201cOU staetcevs SM ESAZSTIE ZS TEEREL RET CETL ZS. LMS ETT ee TEs =o) = E Sete See 7, SStene TTS eo Vt zien Slate ot c2cw. as ~ em pind TS : \u2014 wee Mo OS oo padbed \u00ab ot 8 wT sce S sat = - ~_ 3: oad f7 \u201coe -= aed > 22505 rs = x = cesa e222 EBEtAZTFELIE Bekergtet sta fassc %geeet tS tk Tacat -cus \u2018 7\u201d woiworee te MQ SST Stet Sc es, oe se 2ehegcem\u00e9e ct mG ee es v 4 aetna = ae =v Re cas: TV eVsR ese ose ez Ge TS eNeger I eaieciaa ml ity $ SE eheres SrESCe Sn tC SStC cen les Seri vSryseEer scsi Be CU ase _\u2014_\u2014 tr er \u2014 ~~ -_\u2014 . : _ - ~ = \u2014 = \u2014 - - na. roe =m 4 hm eo teow ee te te tee qt ma ~ tm tae qe , = - ae = mE CE Ew Fae NE EVE SE CEE RSS =F eave * ON He ~ S SDAP RTS TLS .F AG of =~ st wee co Reo . . -- . ~ = - eee STEALS LE ESEP CHKE CEST SE fay Beli cenit TL2in : a < MLAB AIA 2 gies tees ser see semee sos pan ct Taeowoy erst nruss ch ot: = > =~ BaASR S-ey Ate e=st.s : SEMI Ti aD TS ECTEZSZ = 27. > = as sxt\u00b0ssta7 re s-s Orsaanetics So T SESE ZSALET SLE Les es we PCT ITH SEES MTT TSE Soe oR aes re arc th hr pe geceh ete Poy bSESAT HOKE CL eg ESS CER HX, Frcklste\"s7 Slaves = Hes ty c WS \u20ac22 SlLLSMe a,E cS * ESS lil k Oe 3 es 2 ge SESSLEELSESTETS EEE ECESSEsC ESERSS* Eco Sek Tissetss SEETES (tHSECS EELS ay RCE eS Cen S ae, SY met we Le TF, fe Te ticvrsa oo mer a = BAv.wT ere SETS, BMS mee \u2014 ee n \u201c zx Tad ~ OS ertenru wus. = t = - 6 be nm ~*~ Vow Cee Ie eee nea oe a ate Ageos ~ TENS 2% Cem ere cos\u201d Se Et Mn, CBee te oheTsS SZ fk (eo) o Wd SPaer ee tiurs? gf41tD Ae ran eo oe Co = unt esi meres iat = a ea Fer srtt rae Eersce BE : ena fa = 4 2S 22 Pr eo . Toe SS Tt es shy = S r= . #S SI em tS. cher ct EF LIEe = Wrest e = Lote ToT eT Bt cot, Ze DAC SkeY TA + USER ESE Tee Vee ects 2 t=. Lt ywerU Se7 nat Ye ots wSL th SSC LSE Scare ercrrteenc\u201d \u2014 Ze = Cw zs = Cc ce 42 & crs woute TES \u00a5. ~~ % ae LA Ic wc eorv7et tise: ZEETS Da"
+      ],
+      "scope": null,
+      "confidence": 0.6
+    }
+  ]
+}

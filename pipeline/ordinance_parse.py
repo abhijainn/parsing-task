@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import re
 import statistics
-from typing import List, Dict, Any, Tuple
+from typing import List, Dict, Any, Tuple, Optional
 
 
 KEYWORDS_SECTION = [
@@ -19,8 +19,13 @@ KEYWORDS_PENALTY = [
 ]
 
 
-def build_blocks(rows: List[Dict[str, Any]], image_size: Tuple[int, int]) -> List[Dict[str, Any]]:
-    """Group Tesseract rows into block-level records."""
+def build_blocks(
+    rows: List[Dict[str, Any]],
+    image_size: Tuple[int, int],
+    layout_blocks: Optional[List[Dict[str, Any]]] = None,
+) -> List[Dict[str, Any]]:
+    """Group OCR rows into block-level records, enriched with layout detection."""
+    layout_map = {b["block_num"]: b for b in (layout_blocks or []) if "block_num" in b}
     block_store: Dict[int, Dict[str, Any]] = {}
     for idx, row in enumerate(rows):
         if row["level"] != 5:  # only words
@@ -54,6 +59,11 @@ def build_blocks(rows: List[Dict[str, Any]], image_size: Tuple[int, int]) -> Lis
         if row["conf"] is not None:
             block["confs"].append(row["conf"])
         block["lines"].setdefault(row["line_num"], []).append(text)
+        if row.get("layout_category") and "layout_meta" not in block:
+            block["layout_meta"] = {
+                "category": row.get("layout_category"),
+                "score": row.get("layout_score"),
+            }
 
     blocks: List[Dict[str, Any]] = []
     for block_num, data in sorted(block_store.items()):
@@ -65,6 +75,7 @@ def build_blocks(rows: List[Dict[str, Any]], image_size: Tuple[int, int]) -> Lis
         right = max(data["rights"]) if data["rights"] else 0
         top = min(data["tops"]) if data["tops"] else 0
         bottom = max(data["bottoms"]) if data["bottoms"] else 0
+        layout_meta = data.get("layout_meta") or layout_map.get(block_num, {})
         blocks.append(
             {
                 "id": f"block-{block_num}",
@@ -76,6 +87,8 @@ def build_blocks(rows: List[Dict[str, Any]], image_size: Tuple[int, int]) -> Lis
                     "width": right - left,
                     "height": bottom - top,
                 },
+                "layout_category": layout_meta.get("category"),
+                "layout_score": layout_meta.get("score"),
                 "avg_char_height": avg_height,
                 "ocr_confidence": avg_conf,
                 "column": 0,
@@ -128,8 +141,20 @@ def assign_roles(blocks: List[Dict[str, Any]]) -> None:
             sum(c.isupper() for c in b["text"] if c.isalpha())
             / max(1, sum(c.isalpha() for c in b["text"]))
         )
+        layout_category = (b.get("layout_category") or "").lower()
         role = "text"
         role_conf = 0.4
+
+        # Seed roles from layout detection when available.
+        layout_to_role = {
+            "title": ("title", 0.8),
+            "text": ("text", 0.5),
+            "list": ("section", 0.6),
+            "table": ("table", 0.8),
+            "figure": ("figure", 0.8),
+        }
+        if layout_category in layout_to_role:
+            role, role_conf = layout_to_role[layout_category]
 
         if any(k in text_upper for k in KEYWORDS_PENALTY):
             role = "penalty"

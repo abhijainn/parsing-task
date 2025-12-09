@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import List
 
 from .preprocess import preprocess_image
-from .ocr_layout import run_ocr, check_tesseract
+from .ocr_layout import run_layout_ocr, run_ocr_auto, check_tesseract
 from .ordinance_parse import build_blocks, derive_ordinances
 from .reporting import write_report
 from .schema import assemble_output, Metadata
@@ -38,9 +38,9 @@ def process_scan(scan_path: Path) -> None:
 
     print(f">>> Processing {scan_path.name}")
     pre_meta = preprocess_image(scan_path, preprocessed_path)
-    ocr_result = run_ocr(preprocessed_path, tsv_path)
+    ocr_result = run_ocr_auto(preprocessed_path, tsv_path, prefer_layout=True)
 
-    blocks = build_blocks(ocr_result["rows"], ocr_result["image_size"])
+    blocks = build_blocks(ocr_result["rows"], ocr_result["image_size"], ocr_result.get("layout_blocks"))
     ordinances = derive_ordinances(blocks)
 
     metadata = Metadata(
@@ -49,7 +49,12 @@ def process_scan(scan_path: Path) -> None:
         page_number=parse_page_number(stem),
         source_file=str(scan_path),
         preprocessing=pre_meta,
-        ocr={"psm": ocr_result["psm"], "oem": ocr_result["oem"], "tsv_file": ocr_result["tsv_file"]},
+        ocr={
+            "psm": ocr_result["psm"],
+            "oem": ocr_result["oem"],
+            "tsv_file": ocr_result["tsv_file"],
+            "layout_model": ocr_result.get("layout_model"),
+        },
     )
 
     output = assemble_output(metadata, blocks, ordinances)

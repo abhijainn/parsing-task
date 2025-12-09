@@ -16,6 +16,7 @@ def write_report(
     report_path.parent.mkdir(parents=True, exist_ok=True)
 
     role_counts = Counter(b.get("role", "text") for b in blocks)
+    layout_counts = Counter(b.get("layout_category", "unknown") for b in blocks)
     avg_conf = average([b.get("ocr_confidence") for b in blocks if b.get("ocr_confidence") is not None])
     low_conf_blocks = [b for b in blocks if (b.get("ocr_confidence") or 0) < 50]
 
@@ -31,6 +32,7 @@ def write_report(
         "## Blocks",
         f"- Total blocks: {len(blocks)}",
         f"- Role counts: {dict(role_counts)}",
+        f"- Layout categories: {dict(layout_counts)}",
         f"- Average OCR confidence: {round(avg_conf, 2) if avg_conf is not None else 'n/a'}",
         f"- Low-confidence blocks (<50): {len(low_conf_blocks)}",
         "",

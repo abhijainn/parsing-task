@@ -3,3 +3,6 @@ pytesseract
 numpy
 Pillow
 tqdm
+layoutparser==0.3.4
+torch==2.2.0
+torchvision==0.17.0

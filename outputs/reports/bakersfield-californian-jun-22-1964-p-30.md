@@ -7,20 +7,21 @@
 - Deskew angle: 89.70626831054688
 
 ## Blocks
-- Total blocks: 16
-- Role counts: {'penalty': 2, 'text': 14}
-- Average OCR confidence: 39.69
-- Low-confidence blocks (<50): 13
+- Total blocks: 56
+- Role counts: {'text': 55, 'penalty': 1}
+- Layout categories: {'image': 56}
+- Average OCR confidence: 37.22
+- Low-confidence blocks (<50): 51
 
 ## Ordinance Extraction
 - Ordinances detected: 1
   - [0] Title: None
     Sections captured: 0
-    Penalties captured: 2
+    Penalties captured: 1
 
 ## Low-confidence block snippets
-- SHS RLS PY) n . © Bees car oO ~~ Ye Cy — Lo} es aoe ie) oaks he on Ores ie ayers as AA < Besse bele se EM ows neo or” VAC BEET 235 57 8 5e85° nr 4 — QO y iv a Achaea = aSiee oO = 0 2O4N885 we’ > ra an (conf=26.891382405745063)
-- Oo + (conf=48.0)
-- as (conf=44.0)
-- OS ghee @ S (conf=34.0)
-- 56 82 262 Ai py So nada (conf=36.57142857142857)
+- Ne (conf=18.0)
+- ~ i) 10 we in) >) ’ I @ & =) (conf=36.54545454545455)
+- 2 a) oo =| = ue) S fos S e) ~ yw >) by iS roy 'Q ~ S 2 Oo o Es Oo > ~ S Lo] o O ~ al > 4 > A q 3 4 j 2 >} y 4 < 2 j <) 2 ) 4 > ‘ 2 4 ] ) > > : : . ) J ) j ) | | ‘ | { ‘ i : r ¢ t t < « ‘ (conf=48.52439024390244)
+- Tet nr N a wo Sa o> ba jc] tee © Be foo] $ bo?) * 63} (conf=37.11764705882353)
+- of) ek fo} as. f=) ho Ko) a fo is 3h J O > & | a3 aL) oie 3) a Bs (conf=40.45454545454545)

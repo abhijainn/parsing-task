@@ -11,6 +11,9 @@ Each PNG is a single newspaper page that includes ordinance material. The input 
 
 Feel free to add subfolders under `scans/` (e.g., `scans/processed/`) if your workflow needs them, but keep the original PNGs unmodified for reproducibility.
 
+## Setup note for LayoutParser
+- Layout detection now uses a lightweight OpenCV segmenter surfaced through LayoutParser data structures—no Detectron2 required. Requirements are pinned to torch 2.2.0 / torchvision 0.17.0 for compatibility, but the pipeline runs end-to-end even if Detectron2 is unavailable on Windows.
+
 ## Core Task
 Build an automated pipeline (language and tooling are your choice) that:
 1. Preprocesses the provided scans (deskewing, denoising, segmentation, etc.).

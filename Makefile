@@ -5,7 +5,7 @@ VENV := .venv
 # Detect Windows vs Unix-like
 ifeq ($(OS),Windows_NT)
     PYTHON := $(VENV)/Scripts/python.exe
-    CREATE_VENV := if not exist "$(PYTHON)" python -m venv $(VENV)
+    CREATE_VENV := if not exist "$(PYTHON)" py -3.11 -m venv $(VENV)
 else
     PYTHON := $(VENV)/bin/python
     CREATE_VENV := [ -x "$(PYTHON)" ] || python -m venv $(VENV)

@@ -1,0 +1,109 @@
+{
+  "source_file": "outputs\\intermediate\\preprocessed\\bakersfield-californian-aug-31-1937-p-14-preprocessed.png",
+  "layout_model": "cv-contour-v1",
+  "image_size": {
+    "width": 7294,
+    "height": 9647
+  },
+  "blocks": [
+    {
+      "block_num": 1,
+      "bbox": {
+        "left": 161,
+        "top": 1205,
+        "width": 7133,
+        "height": 31
+      },
+      "category": "image",
+      "score": 0.72
+    },
+    {
+      "block_num": 2,
+      "bbox": {
+        "left": 4581,
+        "top": 1219,
+        "width": 1178,
+        "height": 29
+      },
+      "category": "image",
+      "score": 0.72
+    },
+    {
+      "block_num": 3,
+      "bbox": {
+        "left": 5746,
+        "top": 1219,
+        "width": 1548,
+        "height": 48
+      },
+      "category": "image",
+      "score": 0.72
+    },
+    {
+      "block_num": 4,
+      "bbox": {
+        "left": 948,
+        "top": 2267,
+        "width": 3638,
+        "height": 43
+      },
+      "category": "image",
+      "score": 0.72
+    },
+    {
+      "block_num": 5,
+      "bbox": {
+        "left": 4811,
+        "top": 2305,
+        "width": 2483,
+        "height": 23
+      },
+      "category": "image",
+      "score": 0.72
+    },
+    {
+      "block_num": 6,
+      "bbox": {
+        "left": 1052,
+        "top": 3138,
+        "width": 1473,
+        "height": 25
+      },
+      "category": "image",
+      "score": 0.72
+    },
+    {
+      "block_num": 7,
+      "bbox": {
+        "left": 3458,
+        "top": 3168,
+        "width": 1263,
+        "height": 17
+      },
+      "category": "image",
+      "score": 0.72
+    },
+    {
+      "block_num": 8,
+      "bbox": {
+        "left": 5431,
+        "top": 4055,
+        "width": 1755,
+        "height": 15
+      },
+      "category": "image",
+      "score": 0.72
+    },
+    {
+      "block_num": 9,
+      "bbox": {
+        "left": 0,
+        "top": 8410,
+        "width": 3523,
+        "height": 33
+      },
+      "category": "image",
+      "score": 0.72
+    }
+  ]
+}

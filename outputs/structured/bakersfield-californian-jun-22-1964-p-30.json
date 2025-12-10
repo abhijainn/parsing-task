@@ -12,1098 +12,366 @@
         11462,
         7664
       ],
-      "deskew_angle_degrees": 89.70626831054688,
+      "deskew_angle_degrees": 0.0,
+      "deskew_angle_raw": 0.0,
       "steps": [
         "grayscale",
         "median_blur",
-        "adaptive_threshold",
-        "deskew"
+        "clahe"
       ]
     },
     "ocr": {
-      "psm": 6,
+      "psm": 4,
       "oem": 1,
       "tsv_file": "outputs\\intermediate\\tsv\\bakersfield-californian-jun-22-1964-p-30-ocr.tsv",
-      "layout_model": "cv-contour-v1"
+      "layout_model": null
     }
   },
-  "full_text": "lg S | SS) pan \\ RE | a\nNe\nTet nr N a wo Sa o> ba jc] tee \u00a9 Be foo] $ bo?) * 63}\nof) ek fo} as. f=) ho Ko) a fo is 3h J O > & | a3 aL) oie 3) a Bs\n84S 6G 3 As) a. 2\u00b0 hae ao 7 as aes Fa . Sg Eggs MMe He -_ \u2014 3 aso ow cats]\nN 3 aM <7 + 22) +] od E G be 4 o Do | wn\n2 a) oo =| = ue) S fos S e) ~ yw >) by iS roy 'Q ~ S 2 Oo o Es Oo > ~ S Lo] o O ~ al > 4 > A q 3 4 j 2 >} y 4 < 2 j <) 2 ) 4 > \u2018 2 4 ] ) > > : : . ) J ) j ) | | \u2018 | { \u2018 i : r \u00a2 t t < \u00ab \u2018\n~ i) 10 we in) >) \u2019 I @ & =)\na Z Z Z oo IEEE IEEE ae \u2014\u2014\u2014\u2014 ee eS nN ee LL I A A A a A gine a\nlas S38 aa fob) Pa Q e Su yh ere t= ia mn <m {WO E. i 1p Q\nty oO (>) \u00a7 E a te A] > \u00b0 i) fy i] z fy YN ~ 2) =\nwer OE sO\u201d a a acca asa aa aac atta eacmiammmaaen mcmama mma rrr I RR A _ \u2014 pth ep ae CC CS ~ ~~ Cn ey een ~~ es .m 2. wet PKR hm han a en ee a Se ee ra\nee LL LL LA LL LA, LY EL A A A A sere sesereneesngfsfemnta sentra Pemnamamputumdiihn at nama ~\u2014\nSm Y oo & \u00a73- \u00b0% Lor fo] Eo, ga a7 3 aH Y o wn wa ns og DOS o~ aug coma Amu 55 aes 5.8 ~ MACS\n+ \u00a9 & a) N =) Y <t < oF ta bo Qo \u2014] mee vg Q\nY) (aa : Li Y\nhe Sent o \u2014 ee q S (2) wn beg ce) py a a < on oc hqord o a2 ri @)\ni a ae 8 * 7 a _ , \u2014 7 ry mo 8 aot owt 1) 3)\n) 3 d 2] u > y a] > |\n' \\\n4 ] =] 5 i4) \u00ab ve g a r-\u00a5) gy a 3 \u2014Q | Q : >\n3 =] \u00ae a =) \u2014 =] Ke L~] Q o = re} ) > wn OQ Ay ro) 3\u00e9)\n> 09 an \u00b0 aa ON Qs c=} Ss. BD os ae 34 Bs wn 4.0 3 fend pe] 2) ra 6B, or On Min Re\nLap! a s 2 a ~~ ro) a Soa] fan] =] ta) 2 q fo] = \u00b0 Q = \u00b0 E bY)\nz a e oe t~ rt oO 2 Oo 3 ry a) nn \u00ae iss] te he & @ v bo} Q G3 Lal ma\n2 \u00ab We} r < uo\u201d a ) tee] : Fe \u2014 pW e 2 1S ya e 3 o x ws me}\nrey 7) a g 3 oO d > 08 > ar .F 3 xe 93 \u00a32 on a\non fq fx Lo) fo) mS oO 3)\n2 \u00a2 a \u00a2 < x LS J\nwe O\u2122: ae = es ery ss ae paws 45\n-_\u2014 ee ee eee LS LL LL LL LLL LL ELLE LLL NELLA LEAL LLL LLL LL EL I LICL I SOC OA EEE CLE AA LCE LE CCEA OCOD, IO CT CCC OC OA SCA COLA EEF OL CC CET tt\nnm 4 N 4 i] Oo a & 7 ke 4 fQ rt ~ er ri bad fo] ee)\nand co N \u201cY a wo se] ts [=} ow [2] g re) g i 4 te] LO * pd,\n\u2014 rs] | ( ' | |! oem Co t | | wT <tj? fx, | \u2018 \u00a2 als 2 2 | C car Bi fo] A! \u00a2 By Ol. bs\n\"36D HN ry) 8 =| 3} ad 3 pony hy rn) ad wn Ss . as 3 \u00b0 Neb pate) to O oo 2 W) So oo oi 5)\n7; leeioenies eneiebenes elemmiiaies wis | lV / | | | sg | | | \u00bb | | 8 \u2014\u2014 S| 8 4 \u2014 \u20149 \u2014 \u2014-| \u2014\u2014 2 \u2014- \u2014 a , ae | S | / [ a | | | , 4 \u2014\u2014 ~ \u2014\u2014\u2014 / \u2014-\u2014 S eeeees ae di | / | | | | Sf | | | nr | | | oe w 4 (aU) | ho | L/w | | ! || : | || | | 17 \u201c : (4) <[ rp) lee | | ee ee =a | | | | \u00b0 \\i, [ 7 | Y) OG , if < < | \u00ab | . S 9 \u2014\u00bb\u2014 \u2014|\"*V\\\u2014 \u2014 \u2014 \u2014] \u2014- \u20143 \u2014 \u2014|\u2014 \u20143\u2014- \u2014| \u2014\u2014_3 \u2014 \u2014 [) \u2018 = \\ < < <f z lay | | | 2 | V 1 ) r 3 \u201d mM - | < | | 8 \u2014T eo SR eR eB ee oe We fo ot 3 | | | 3 lj: | tf\nBra 3 sae\u201d Fase mma ee 23\nB 2 it] oO x 1 | n fe & E < fa ~ < Sal n Al look\n> <o] N Ww Leo} 5 f~| a > CY) > > on] > b v4 nn x]\n> (as O po Z iL > <\nWw to i=] od =| 2 > v 'y) Te) ond Te] b pat o x] |\nBree go 2o\na emimmieietnnrnenmmnecmnesseeemencnpe tem ec am _ ee, See Ee ee Eee\nae 4 tea oN Pa oot) He 530 was w Ps o> t* gO yo. a3 pois 28 mo A. 20 Ea ei 1)\ntw ov. 3 a) a ba \u00b0 \u201d rf a 5 2 \u00ae be % n a a i) [o7 = <\ni =) \u00a5 C 4 < D > 7] ; ) 3 ] =| 3 \u00bb\nDo Bes UES ayo, nu > 96 ' omit neo\nne i - ee\n> \u00b0 NI 3 \u2014 = n 4 4 4 4 \u00b0 > 2] = > 2) 4 I > rc] 4 a 4) < Y _ D 4 D -<_\nee sy} > 7] o) = R a re v CN < iy \u2018s] a \u2018-) o a\n| aE , \u00a399 t]o & St: ES 3 oek te [0g = ae S68 \u2018Orn ge\" a3 VAS Bee 828\n\u2014< \u00b0] N j : ) 4 4 ; >] 4 ) \u2018 ( : ; )\n= ~] NI 3 C 4 < > 1 >| 97\n>] > 1 \u2018 > > ? . 4 4 J\n5 5 \u2018me oY i) a & nN 9 iid a o 4 oa x - < to a8 oH aren iJe) Q vata an om a mi pe hj.c poor) eer ets Obtee wn i\nrr rp nt re eg ee egeenngenenpemneneee\u2014eem-ee \u00abaout tere ee > senses lm tt nl i a te OC A CE A A LES LL AL I A A CC AT CD tt ED",
+  "full_text": "30 Mon.,June 22,1964 The Bakersfield Californian\nEdgerton Shoes Now at Ralph's\n\u2018than SEE THEM TODAY 65-64. Alvin 2782 Tangerine! 1523, 19th 283 \\ eee\nLegal Notices | Legal Notices | Legal Notices | Legal Notices | Legal Notices | Legal Notices Legal Notices Legal Notices : y CERTIFICATE OF BUSINESS | Chester Avenue, Bakersfield, Call- titious Firm Name fornia. UNDERSIGNED, does here-| | 2. That said hearing may be ad- ngroer certify that John Mickelson con. | Jouined from time to, time at, the z jucting an Advertising Board tore 2519 So. Chester Ave., City of Bak-| an: \u2018 f said\nChe ion rsfield, County of , State jeclare the cones. ot\n@ 0 \u00b0 m hearing shall California, under the fictitious firm| benefit Seanlihed if any, and the ; name of Ad-Mike Ei ind| assessments, if an: be levied. That sala firm is composed et the| Any\" aasessments\u2019\u201d made\" within hose and| zones of benefit established pursu-\nfollowing persons, w! ad\nt}ant to said ing shall be levied TAFT _ SECT29ZISG OF THE ORDINANCE CODE OF KERN COUNTY) \u2014 /sdresses are as follows, ic| on all taxable property within such | 7 | | SECA T.31S., R.25E. MDB&M Blvd, Los A of benefit on an ad valore! WITNESS: my si a it this resolution shall be L icing bscaesiachi CALIFOR mtA aoa 1 oN MICKELSON acenaar fl once = \u2014 for three succes\nSTATE OF CALIFORNIA @ Weeks prior hear. . 2 sa, | ing in The Bakernfiea \u2018Californian,\n2 COUNTY OF KERN ) newspaper neral circulation RoI ES, SenRONES. y A A RE eg fh 'the agency. ! 1964, before me a Notary Public|June 8, 15, 22 3) | LEGEND in'aha\u2019for sald County aaa \u2018state, | =o commissioned [sat Gore, \u201cpecomaity appeared pketice, freee hereby t rete = seated ; \u2018wilt y the tr | | | | Act Usk AsmiouuRAL ZONE ibe cite sai ot\" ened \u201cPanne Sasa seribed to the within Instrument, me om | | i me ee oe coe gine clo Mh ea gg A-t | Ans A-t At 2 | ae ae, WH , \u2018I have hereunto. set| obtained at the Business Oftice of * 3 my hand and affixed my official|the District at 2000 24th Street, i seal the day and year in this cer- Nogeiomee California. Bids will tificate first above written. ress 4 ETH HAMMOND, prior \u00a2 t \u2018July a 1964, and will be He Notary Public in and for \u2018sald | publicly opened on cr about 3:30 iE | County and State Bist, of that, ata, My Commission Expires The Board of Trustees, Kern Rie R-T/A-1 A-1 13, 1968 | | June 8, 15, 22, 29 (6-30) | Za unson_|Rt BEFORE THE BOARD OR DI- a Rt Ro aN | le | count {WATER AGENCY i wy of: wag | | ig RING ESTABLISH\nIn_ th 5 HEAL TO. AO At Ast me CERTAIN ZONES OF BENEFIT | ah a AND, MAKE ASSESSMENTS Aa af \u2014 2D eereat AS) 7 4 1, EDNA PURVINES, Secretary oe | | i of ithe, Board er ey of, the | CO. ~ ater the | Whom A-t A-t A-t | Aa ~ Sou MF Bare eeete er horse, ~, ae. 9 hereby certity that the following otic n | we Feroluton,\u201c\u2018propored. Wy Direetr| the undersigned \u201cproposes to ell 1 i ryant, s\u00e9conded by Director Cur- | alcoholic beverages at the premises, T.31S \u2014R.25 E. fen was duly Passed and adopted| described as follows: 24985 Stock- official meeting iereot this ein Oas| eticg Eotuaat te eaiaee woeen ts quests DY the following |tion the undersigned is applying to AYES: Bottortt, Gianopulos, Cur-| rece \u201cControl for iseuanee ete, By original application of an alcoholic\n_ 19. beverage license (or licenses) for | | | , [SALE BEER \"anyone desiring he Board |Drotest the issuance of such Il- Kern ense(s) may file a verified pro- these. premises S nN\nAgency Act/| this notice stating grounds ipa de- in part that for the por-| nial as provided by-law, \u2018the pret ments pursuant|jses are not now a were tor the\n1 AN ORDINANCE OP THiz BOARD by the Board of Supervisors of the Supervisors of the County |take effect and be in full force on| the same. Sacies sella\u2019 tarantino (COU \"TER full-color pictorial cloth; seven ing of two (2) sections, was duly\u2019 JOHN HOLT DOES ORDAIN AS FOLLOWS: lof the members of the Board of| 7287-156 hereof ig hereby amended|June 22. \u00a2\u00a2 toon County Civic Center, Truxtun ana ington 4, D.C. CLASSIFIED AD INDEX 1 I 3|Business \u00a9; 6| Business 0; i 6/0 i Services 10|Help Wanted\u2014Male \u201412|Help Wanted\u2014Female 13] Situations Wanted\u2014 ews| us ini) permanent ni lakers \u2014 | saie Just north of Bi Years experience, partilme or| $3 pa ee SS. Lost\u2014Found\u2014Strayed of\u201d ip abil. | waving fie nda a \u2018Cor- Money Mo Baer Oo Be \u2018hone \"TE 1-738. \u2018PA 22671, 281 | 300 OTN ined rn ay gare, Taint: | JOBS LAWN SERVICE, free_esti- Personals Bet Beauty\u201d Salon, East Bakeraiel,| Tural| resume tor Shasta County: nitie Co, | Mates, complete maintenance, Phone Financial Post Office, Box 818, Redding. 21/3260. Real Estate = : 4 3 FIRB; \"incase iets, ose Sewer Cleaning Service. Fa 52%, Bosinese Opporianities Gomer io fabs Oya ee ae Peemresneamera : 5 aa gation, Ample, barking, Past, his-|training available. Call FA 5-914 or ~~ WESTERN geu| a Fire and Casualty EXPERT painting. oes Tra Bi fn nowt Se A ee Chea 3 SAtd ERIS Ge | Eraelonaient 4f| Full or part time nr, fast work. Free esiimates. Eat 6-709 UY CLARENCE THIESSEN service, station for lease.| Contractors and Builders ig Py yy ng ee ST seen Modern, maltocated siston, which picy NTED\u2014cafeteria and snack ma REAR ee Occupational. Services \u2018Monday, \u2018Tuesday, (Of Teal estate foans. EM 65155 evenings gery staton a Agenc' Personnel. Must be eat and efficient | x floors, \"wash Windows a Help Wanted\u2014Agencies 11 | Wednesday, Friday and 20 Chester Aven TPE TC ga7yg| MAYATR closed. Lats of demand) perience. preferred Dut not necet-| JOBS AVAILABLE NOW FOR only et See | walls. FA S70 Bale Wanted Male = nae Phone FAs rows eres fo ot eg aE ee ae 4 ol EXPERIENCED | PERSONNEL |SHARING, RETIREMENT. MAXI ani \u201cavailable \u2018aot at ite 36th PAINTING oterior, exterior, At Eee Pam female He re TS Sl at GA we ig ee teas BR FS. Sl nce ao om to Sl, Se, yee eon, ee eee BSS \u2014Sr 15,000 to invest i 1 . . AY tuations 8 fated Mae x6 (be, Caravan Inn, 1622 Union Ave.|and seconds. Free appraisals and business. Write 1127 Portesvella, Seestiniat expert typing, s3es) THURSDY Eatin = no Broa H Yes ee elem fat ao A 0, DRIVE-IN Bw 23 Scat ee het. Stang Sn For Les-Found-Sirayed 2 5 5.3225 64-tf) ONE OF THE CITY\u2019 slay PLETELY equipped remodel \u2018and casualty, \u2018work gu For Rent\u2014Room With Board fees eo Tons,\" Now EMOYING THREE |Giee \u2018cheat IEE Gee eel ee hee Cae a ro me For chihuabon with, & Diack mask, TOME, LOAN FIC BUSINESS. A\\ ARKING. |tion, ideal for couple, feason \"for| pu \u2018tltieae, airactive To ao For Unfurnished 31 | turquoise collar bag been] CLEAR YOUR BULLS AND REED 914.000. Sal stalin. \u201cGood\u201d terms. EX) Le Are ith \u20183250 Ward EXPERIEN PLE SRE a For a Se Bid o'st._ \"ae IR CREDIT IN GOOD STAND-| 4\u00b0\", pence THIESSEN $5505 after 6, REMOUEENG, plumbing, earpen- Fer HeotApiss Unturaished \u2014 2ltog\u00a2 \u2014 Tan and baal Garmas| ete > AND ORD LOANS| ay Se FA 44947/ FOR LEASE\u2014Modera bay _serv.| set moe, week 3201 F S be work record ta eae, oa tering, | electrical Patios. For Rent\u2014Apis, Furnished 224 eee Getting of Furar| ARien agheule on 3a Bee ee team ee aise t. Sra asa\u201d Ay ne ie 7 reward. Me. | $s \u2014\u2014\u2122| oe Oil Co. P.O. | plies Re a ee For Hent\u2014Farm Land 24| Phone 3068165, wilt you Pymia 7 Box 107is Bakersfield, Cat.\u201d ri] A\u00b0comting cients Gismiet FA 5-725] \u2018ous days,| PAINTING, ee 3 | (oat\u2014Bince and tan Corman ther: \u2018Years with estab- 53 = | was 2 a ee ee mefRy ass Gees, wom Se Eat a al ccrenms Me a . Wanted to Rent\u2014Apis Serene around neck on PH 25) furnished. Reply in \u201cstrict \u2018config: 72 2217. \u2014__ ac a bay Jn person. CN. ohnston fon Bad st. eee ce ma Nien iced re este Wanted to Buy\u2014Prop. 30| LOST\u2014Ne celkhound puppy. 5,098.50 % \u2018MR, THOMAS, 327-3333 $100 week plas) oe Smt 0 __ FE Ee eniy Beek moped |\u201d c rama more weary. |perug ie eee Bo Oe SL oe Young Men roperty fefar, or fatrmaiionTeading to hs| p' RESTAURANT for sale\u2014Excellent| ready\u2019 installed. Ve | za: | Bo 300 (00 For Sale\u2014Lots Saree See e-194\u00a2 \u2018to $2.73 hour spare time. Work\u2019 evenings 11| Cleanup, hauling. EX $-9538, 366-0429. For Sale\u2014Unimproved Land complete auto repair. faly equipped | op omer | Saleumeny inde and oat ot pl Sta 5 v spa. |ROUEWEE oer Swi ar Sale\u2014Unimor busines crtablshed, Buonlent ocx Schools\u2014Instruction 7) vaseus. ial: fervieeetbalshed, fod, drug and CARPENTERING, remade. ot ted to Buy Automobiles yo ag ee . Graduation -_POrter 2475, MeKitt vy SER Ssonotee Sevier S| orsonals Sle Ea eel eens | cop pammees i aMOMRSER AMOUR PDAS, | ae fae Sen | MEDICAL ae ae ars ut ae oe tae ponies, inclnding Fe | erience, and one\u2019 year \u2018supervisory| ence, heceasa | Sat-r08 WILL anyone witnessing automobile| mares\u2019 and stallions \". ALL NEW. Soca se Sevoncecie nce. fersonnel office, | accu 7 Farm Equipment Sion ee Suna Sat Th a amaee | Copper Princess, a sorrel with colt TMINUTE WASHER Heip Wanted\u2014Male 12) diy tai: ae ee ee Building Material \u2018| colision om June 3 af 1 p.m. carner| COPPet, We have installed over 200 coin) EE Furniture, Pixtures HY Please phone Mrs. \"McGuire, FX x. King, color sorrel laundries in Southern Welders Spenaeaanaeannanansaanmmanaanmmanaaadl \u2018comy carpen- For Sale\u2014Miscellaneo BPR Palomino, cellent bank references. Cali or|2_ passengers, Hel sis ing, Diveprint_ ram ts and Equipment a eae = =, \u201capple, will Write aie ph % UGK Driver, Diesel class Ay Tocal| With, over 3, years experience. $3.26) Help Wanted\u2014Male, ier pullers said individuals, EM mene. S68 |$30 OR MORE per day for man or Beweet cet 4 \u2018DOWNTOWN ao en for growth.\" Very reasousthe, tease tii | Co. Post Oitice, Box Sim, Redding. ROEBUCK & CO. |= __ aioe gi Wanted \u201csiscellaneous S| Bae, doumtoms, ero, Bess Sv\" Lie Princes of Shand Rome, | Peat. Phone \u00a5A 2990 for Gta | mane | CT eGrNeRS for \u2018County af| HOS Opening for | seme experience required. Ail others Annooncements 1) eee an Sygeeht|Chetaat Dalen aller \u201cgrey en Services 10 | Siacera: Calforna\u2019 State rosea ic} Blense donot fall Call between 3 Situations Wanted \u2014 i oe 438) Paper, will accompany sil. horses INVENTORY BQUSE (office cleaning. Depend.| SiS pis. ELT.\u201d ceriifieate and. 2 Brake Peso re cobs eames Fem 17 \u2018Water| form \u2018ot. verification, mi OF SUPERVISORS KR \u2018THE|County of Kern, State of Callfor- aos Kern, State of California, |and after the 9th day of July,| Section 2. Section 7297.156.1 is stie ts 1 that Wi full-color illustrations, present- Announcements VALIDI Re (offers ot] IF YOUR HAIR is \u00abproblem, see OFFICE BUILDING for rent or| WANTED \u2014 Bookkeeping accoutts,| SOMiE DEALERS earn more than \"ESCROW OFFICER Male 16 ip Wanted Fer | eS ES A et acer. able\u201d to person z ies APPLY eet, Std Work, Tease ferences. \"Cal N INVESTMENT ee eee % janted to Rent a0. 6 \u2018account i + For Sale\u2014imp, Sub. Property 38) a\u201c FA EX 8.0451 B: an. Sos nen ery\u2019, attractive,| pinance trainee, 23 10 27, DEPENDABLE 4 \u2018OF proved Lan various, . CARPENTERING, $e ee 54 \u00e9aou|_______assjcnmmetic, route, 4, hours, a. day-|titiio Gray, 5007009 or FA sa Radios and Appliances Been Bakeratic call EX S208. Bex Per 3 ach we oti Female 14) 8 Fruits\u2014Vegttables\u201dshrube Pa an! you. Pron. Write Me. BAL| = Fourwheel\u2019\"Smith wagon, 6pony| only. store on main artery| transportation, zeae Serene. tame iste a ein , \u2018ADOPTED W THIS FORM BY RESOLUTION OF p in accordance with the) \u201cined, {t COUNTY 01 N, STATE OF | nia, at a regular meeting of the| (SEAL) 1964, and prior to the expiration |hereby added to the Ordinance) of the territory lying within Sec-|certain zones of benefit and levy | ation page. 544 294x456x Income Properties ee t| pay, $1000.\" Call\u201d FA. 7-1651 of| For information on lease, call Wasws| ,\u2122arried 0b t al EXTRA CASH | ste, | Regular, weekly of For Exchange\u2014Property FUL, as or part time, take ox-| aoa. 2 ace eae epee set Friday \u2018R a PAINTER needs work, Men! Here\u2019s News!|te zs om Sos RE 'ae avi tse aa one Rept parka Ne oo |\"\"aomes conten SERVICE (set, Ret ase camera\u2019 Eee| _,,MECHONIC |Help, Wanted\u2014 oes oa, ive a ; CoMMIssiON OF THE COUNTY OF KERN, SraTe OF CALiro cauironwa, benefits and, for e, may CREIFORNTAN CONCERNING| Board of Supervisors held on the] ATTEST: of fitteen (15) \u2018days. from. the| Code of the County \u201cof Kern to Uy and 18 of T.21s.,|sesesements pursuan to . a and Ind. write 2001 Union. De Watson \u2018Realy, FA 7Si1 \u00b0\u00b0 Welder, out of town, $250 For boat, car, vacation, ete. In| jnt company\u201d FA vier py a new \u201clawns, For Sale\u2014Automobiles reasonable, \u2018Take ders and deliver, average $3 to 94 cor ceaeral_ poaseqori, Mom ay a CED, mow, edge, clean: Livestock Riceland Queen, PPI bar [i anche omnes | Str ura, 10 years nel \u2018amous Vanilla herpess Joving good business. LERS matact Personnel Office, Mad-| QUALIFIED B ME- | Seca as oe oe establish zotien of benefit reflecting sume 99 23\u00b0 AMENDMENT OF CHAPTER 1,| 9th day of rg \u2018Toes, by the fol- VERA K. GIBSON passage ereot she shall be published|read as follor B.&M., as more par-| 14.2 of the Kern Count 7/16 inches. Send $1.00, plus 10 For Sale\u2014Trucks RBA building, (Call FA 47771 or TE| Write EMPLOYMENT AGENCY Spe ay rh Friday, 8 to 4 Live 8 \u2018and Supplies 5 | mighta. supermarket. Excellent opportunity | estimates. White, 671-2443. to: Shasta Title y Nunn-| Bush Shoes | _ EA! nesses for above. Saddies,_ brides, LERS REPAIRED, painted, and | {1s Cocaty EXPERIENCE, a | K DECEMBER 1963, ei venefit resulting, t9| a . DIVISION 1, PART 7 OF THE| lowing vote, to-wit: inty Clerk and ex-Officio bnee in \u2018The. Bakersfiold\u201d Califor-| SECTION \"7297.156.1. TSTAB-|ticulatly act forth int the ereeied | AEeNcY Act: and that \u00ab cents for mailing to The Bak- \u2018wo H WHEREAS said Section 14.2 also|\\(/i ORDINANCE CODE OF THE, \u201cars: Holt, Fairbairn, Webb, Sion of the Board of Supervisors| nian, a newspaper of ponerel cit: LISHSEN'T OF PRECISE ZONING | and revised zoning map attached ec ce oe Se e | | | | | | fle a lage! provides: that \u2018no. asgessrme neha) Window peppered SOUN Ni, | Salzer culation, published and printed in| REGULATIONS IN CERTAIN |to this ordi and made a part mail be held on july 12, 1964, a\u00a2|erstield Californian Information ee \u2018TivE TO ZONING MAP #140,|\" NOBS: N THE BOARD OF SUFERVISORS|the Comty of Kern, State of AREAS. The official land use or |of thie Chapter an though fully set! 19:00 AM. at the Chambers of|Bureau, 635 F St., N.W., Wash- sernsenycommry ru tm orrcut ome mar mas |i se\"ts'UA'n \u2018P| hoy gt York's Shoes, 404 Bale The following ordinance, consist-| | AESENT: None. OF THE COUNTY OF KERN| California, together with the names| zoning map referred to in Section| forth he t length the pour of, Supervisors, Kern\u2019 4 fous As 5 intends to do 80 a1 a public * | suena lvisth LAKE | | | sei LR Rg i cate oh Yee Sk 3 SPONNAE. TE COORTY OF RENN, OF TUE OTM CF eumENNORS | SDS! fay, hour and place wi ere \u2018GF THE COUNTY OF KERN, STATE OF CALIFORNIA, AT A REGULAR ail interested persons may appear| \u20acT St., putting seven BB holes | | | poll gn ig nd on or OECEMGER 1963, ne pe heard and ern County| #2 a window. This occurred H | VEO pase Water Agency has executed \u00ab con-| sometime Thursday night. i . . ae smh the State of California \u2018or obtaining water | | | | | dine way\" Sa.) TODAY'S ROOKLET OFFER wee a bursiant to the provisions| Any child will cherish his own said 8 2 for establishin | | | | | ae ready sone 2 for establishing |copy of the Children\u2019s Rainbow KERN COUNTY PLANNING COMMISSION ow He,\u00bb ag rr ne,|NeW Testament with Psalms. 4. regular! d and adopted Chat f the Board of | Section 1. This ordii hall] Supervis jeeeea de cane ee ames) vere: ee Jand regularly passed and adopte hairman of the of ection 1. This ordinance shall) Supervisors voting for and against|in order to ad a | DIRE CTORS S| full i ;\ntear fi of alcoholic beverages. \u2018The\n\u2018EXCELLENT PLOYEE BENEFITS. EXCEL. |Our SEARS OUTSTANDING _ EM- LENT OPPORTUNITIES FOR -\nHAVE ant able ey 2s \u201cscan \u2018St. be \u2018Apply in Person fontract adds four, income, will BABY SITTING, ight\nt| mates eu eas. OT \u201coe rt ax Ie STREET. 985 Street, Ya ction, month. aie STUCED esl RE, Si veage ua aes Trsegured fivefigure income sinual| S325 \"teiste int \u2018cPendable. Ft Final 4 Financial \u2018eect! Coe ee ees Sears Roebuck \"SRE ReiEER nom | alee bays at 6% . HOME LOANS 6% Service ofall \u2018ypes of real eta beet, = ae im Seca eee! areata\u201d ae fe ae FOR CONSTRUCTION, PURCHASE, x REFINANCING OF HOMES, on See iF Teh cae hour RAD DEEANG, AWD ,OActNEIxG, SHAFTER: ASCO, MCPARLAND] song Galtorsia Ave. FAY 7a01 Delicatessen nical background not require. | S09 L1'8 to. i2 a.m. SEARS BY MEASON OF SALE OR REFINANCING\u2014INTEREST HATE 3-84f| Excellent equipment, room for ex- ee USUALLY 6 PER CENT. TARPAL ESTATE LOANS |Panson. Good lene. \"Priced First Federal Savings CORON SHR HEAT = \u2014_\u2014\u2122 over. te : gs & phn \u2018Ave., Phone \u201d\"s eon ee Rand Employment potion. Hecume of| MEAT : ioe : QUTTARLE SOGHETY Fama | SLA\"G,anele, vem, ma sory Loan Association of Bakersfield Lanier Real NS. wate gid 1815 2st FA 7-4848 apy time \u2018ar \u2018as! Secretary, ght ato \u2014\u2014\u2014\u2014_\u2014_\u2014__\u2014\u2014\u2014 1517 18TH STREET FA 44773, P12 ~ Real Estate loans S|Real Estate looms S| 4 Satie ete eat st ee mee S| Route Sa Salesman U \u2018ventory, \u2018cash. Write F.0. Box| Beer Parlor Order clerk, good on phones, \u2018Opportunity for advancement Be 24) excelent ood potentiat| General\u2019 office, asic bookieepiag [oo dag\u201d ey Ue Ft Real Estate Pua camomen mon en: | Pred for gtk eae sonia, ier 150, ach I ce scare LOANS Esa teay fe! ca Cafe Partin \u20acictap M008 oar| Proeeele 1 FOR YOU GUYS Qeiness? Requirements: ae ad for Refinance, Sale or Remodeling jit tee win eae mera sf |e Sea i ae Bae Sine | Grae sos Stnnten of. hour eres Anny 0 on Single Family Homes sernia_Ave. Call FA 3499. 351 say uses tetvein, establiehed heathen: 8 INTERVIEWS fommission in : a ag ee \u2018credit, industrial where sell co $7, NICELY furnished, clean, cool, John J. Wiebe STORE BUILDIN Feedage A Fok 9 (Bras hei te AGENT s Sale or Lease ae \u2018 \u2018WATERS, INC. \u2018CAMP COUNSELOR over 2 a \u2018benefits:| LOVELY air cooled, quiet, privacy, \u2018THE UNITED SAVINGS AND LOAN ASSOCIATION 20 \u2018su #r. FA 17-8433 2110 Lotus Lane bor bng = \u2018experience. 5 be Sn nN emma ng",
   "blocks": [
     {
       "id": "block-1",
       "block_num": 1,
-      "text": "Ne",
+      "text": "30 Mon.,June 22,1964 The Bakersfield Californian",
       "bbox": {
-        "left": 4947,
-        "top": 1930,
-        "width": 719,
-        "height": 26
+        "left": 54,
+        "top": 95,
+        "width": 496,
+        "height": 25
       },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 26,
-      "ocr_confidence": 18.0,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 1
-    },
-    {
-      "id": "block-2",
-      "block_num": 2,
-      "text": "~ i) 10 we in) >) \u2019 I @ & =)",
-      "bbox": {
-        "left": 2169,
-        "top": 2623,
-        "width": 41,
-        "height": 348
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 20,
-      "ocr_confidence": 36.54545454545455,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 7
-    },
-    {
-      "id": "block-3",
-      "block_num": 3,
-      "text": "2 a) oo =| = ue) S fos S e) ~ yw >) by iS roy 'Q ~ S 2 Oo o Es Oo > ~ S Lo] o O ~ al > 4 > A q 3 4 j 2 >} y 4 < 2 j <) 2 ) 4 > \u2018 2 4 ] ) > > : : . ) J ) j ) | | \u2018 | { \u2018 i : r \u00a2 t t < \u00ab \u2018",
-      "bbox": {
-        "left": 3638,
-        "top": 2600,
-        "width": 78,
-        "height": 6691
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 26.378048780487806,
-      "ocr_confidence": 48.52439024390244,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 6
-    },
-    {
-      "id": "block-4",
-      "block_num": 4,
-      "text": "Tet nr N a wo Sa o> ba jc] tee \u00a9 Be foo] $ bo?) * 63}",
-      "bbox": {
-        "left": 5178,
-        "top": 2105,
-        "width": 55,
-        "height": 774
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 25.941176470588236,
-      "ocr_confidence": 37.11764705882353,
-      "column": 1,
-      "role": "penalty",
-      "role_confidence": 0.75,
-      "reading_order": 2
-    },
-    {
-      "id": "block-5",
-      "block_num": 5,
-      "text": "of) ek fo} as. f=) ho Ko) a fo is 3h J O > & | a3 aL) oie 3) a Bs",
-      "bbox": {
-        "left": 7193,
-        "top": 2118,
-        "width": 81,
-        "height": 776
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 41.72727272727273,
-      "ocr_confidence": 40.45454545454545,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 3
-    },
-    {
-      "id": "block-6",
-      "block_num": 6,
-      "text": "84S 6G 3 As) a. 2\u00b0 hae ao 7 as aes Fa . Sg Eggs MMe He -_ \u2014 3 aso ow cats]",
-      "bbox": {
-        "left": 7341,
-        "top": 2125,
-        "width": 115,
-        "height": 768
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 38.26086956521739,
-      "ocr_confidence": 38.04347826086956,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 4
-    },
-    {
-      "id": "block-7",
-      "block_num": 7,
-      "text": "N 3 aM <7 + 22) +] od E G be 4 o Do | wn",
-      "bbox": {
-        "left": 7038,
-        "top": 2139,
-        "width": 45,
-        "height": 752
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 31.0625,
-      "ocr_confidence": 36.1875,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 5
-    },
-    {
-      "id": "block-8",
-      "block_num": 8,
-      "text": "a Z Z Z oo IEEE IEEE ae \u2014\u2014\u2014\u2014 ee eS nN ee LL I A A A a A gine a",
-      "bbox": {
-        "left": 3752,
-        "top": 2888,
-        "width": 3912,
-        "height": 28
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 13.454545454545455,
-      "ocr_confidence": 15.590909090909092,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 8
-    },
-    {
-      "id": "block-9",
-      "block_num": 9,
-      "text": "las S38 aa fob) Pa Q e Su yh ere t= ia mn <m {WO E. i 1p Q",
-      "bbox": {
-        "left": 5334,
-        "top": 2910,
-        "width": 86,
-        "height": 694
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 49.31578947368421,
-      "ocr_confidence": 43.94736842105263,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 9
-    },
-    {
-      "id": "block-10",
-      "block_num": 10,
-      "text": "ty oO (>) \u00a7 E a te A] > \u00b0 i) fy i] z fy YN ~ 2) =",
-      "bbox": {
-        "left": 5679,
-        "top": 2980,
-        "width": 35,
-        "height": 709
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 28,
-      "ocr_confidence": 45.36842105263158,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 10
-    },
-    {
-      "id": "block-11",
-      "block_num": 11,
-      "text": "wer OE sO\u201d a a acca asa aa aac atta eacmiammmaaen mcmama mma rrr I RR A _ \u2014 pth ep ae CC CS ~ ~~ Cn ey een ~~ es .m 2. wet PKR hm han a en ee a Se ee ra",
-      "bbox": {
-        "left": 0,
-        "top": 2991,
-        "width": 3631,
-        "height": 31
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 14.454545454545455,
-      "ocr_confidence": 22.386363636363637,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 11
-    },
-    {
-      "id": "block-12",
-      "block_num": 12,
-      "text": "ee LL LL LA LL LA, LY EL A A A A sere sesereneesngfsfemnta sentra Pemnamamputumdiihn at nama ~\u2014",
-      "bbox": {
-        "left": 5187,
-        "top": 3700,
-        "width": 2477,
-        "height": 20
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 18,
-      "ocr_confidence": 17.736842105263158,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 12
-    },
-    {
-      "id": "block-13",
-      "block_num": 13,
-      "text": "Sm Y oo & \u00a73- \u00b0% Lor fo] Eo, ga a7 3 aH Y o wn wa ns og DOS o~ aug coma Amu 55 aes 5.8 ~ MACS",
-      "bbox": {
-        "left": 3832,
-        "top": 3717,
-        "width": 117,
-        "height": 782
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 38.41379310344828,
-      "ocr_confidence": 35.13793103448276,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 13
-    },
-    {
-      "id": "block-14",
-      "block_num": 14,
-      "text": ") 3 d 2] u > y a] > |",
-      "bbox": {
-        "left": 4049,
-        "top": 3950,
-        "width": 45,
-        "height": 397
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 33.1,
-      "ocr_confidence": 41.7,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 18
-    },
-    {
-      "id": "block-15",
-      "block_num": 15,
-      "text": "Y) (aa : Li Y",
-      "bbox": {
-        "left": 6497,
-        "top": 3726,
-        "width": 95,
-        "height": 781
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 189.2,
-      "ocr_confidence": 37.4,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 15
-    },
-    {
-      "id": "block-16",
-      "block_num": 16,
-      "text": "+ \u00a9 & a) N =) Y <t < oF ta bo Qo \u2014] mee vg Q",
-      "bbox": {
-        "left": 5913,
-        "top": 3726,
-        "width": 34,
-        "height": 784
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 24.58823529411765,
-      "ocr_confidence": 35.529411764705884,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 14
-    },
-    {
-      "id": "block-17",
-      "block_num": 17,
-      "text": "he Sent o \u2014 ee q S (2) wn beg ce) py a a < on oc hqord o a2 ri @)",
-      "bbox": {
-        "left": 6135,
-        "top": 3757,
-        "width": 74,
-        "height": 749
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 27.09090909090909,
-      "ocr_confidence": 37.72727272727273,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 16
-    },
-    {
-      "id": "block-18",
-      "block_num": 18,
-      "text": "i a ae 8 * 7 a _ , \u2014 7 ry mo 8 aot owt 1) 3)",
-      "bbox": {
-        "left": 0,
-        "top": 3905,
-        "width": 3576,
-        "height": 33
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 12,
-      "ocr_confidence": 29.333333333333332,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 17
-    },
-    {
-      "id": "block-20",
-      "block_num": 20,
-      "text": "' \\",
-      "bbox": {
-        "left": 2256,
-        "top": 4329,
-        "width": 70,
-        "height": 312
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 103.5,
-      "ocr_confidence": 42.0,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 19
-    },
-    {
-      "id": "block-22",
-      "block_num": 22,
-      "text": "2 \u00a2 a \u00a2 < x LS J",
-      "bbox": {
-        "left": 2325,
-        "top": 4783,
-        "width": 28,
-        "height": 173
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 22.125,
-      "ocr_confidence": 68.625,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 28
-    },
-    {
-      "id": "block-23",
-      "block_num": 23,
-      "text": "4 ] =] 5 i4) \u00ab ve g a r-\u00a5) gy a 3 \u2014Q | Q : >",
-      "bbox": {
-        "left": 3822,
-        "top": 4529,
-        "width": 39,
-        "height": 784
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 36.22222222222222,
-      "ocr_confidence": 29.38888888888889,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 20
-    },
-    {
-      "id": "block-24",
-      "block_num": 24,
-      "text": "on fq fx Lo) fo) mS oO 3)",
-      "bbox": {
-        "left": 6501,
-        "top": 4712,
-        "width": 34,
-        "height": 432
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 32.75,
-      "ocr_confidence": 30.875,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 27
-    },
-    {
-      "id": "block-25",
-      "block_num": 25,
-      "text": "3 =] \u00ae a =) \u2014 =] Ke L~] Q o = re} ) > wn OQ Ay ro) 3\u00e9)",
-      "bbox": {
-        "left": 6671,
-        "top": 4538,
-        "width": 36,
-        "height": 779
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 29.55,
-      "ocr_confidence": 24.55,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 21
-    },
-    {
-      "id": "block-26",
-      "block_num": 26,
-      "text": "> 09 an \u00b0 aa ON Qs c=} Ss. BD os ae 34 Bs wn 4.0 3 fend pe] 2) ra 6B, or On Min Re",
-      "bbox": {
-        "left": 6255,
-        "top": 4539,
-        "width": 78,
-        "height": 781
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 31.346153846153847,
-      "ocr_confidence": 42.76923076923077,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 22
-    },
-    {
-      "id": "block-27",
-      "block_num": 27,
-      "text": "z a e oe t~ rt oO 2 Oo 3 ry a) nn \u00ae iss] te he & @ v bo} Q G3 Lal ma",
-      "bbox": {
-        "left": 7085,
-        "top": 4551,
-        "width": 42,
-        "height": 767
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 23.52,
-      "ocr_confidence": 45.04,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 24
-    },
-    {
-      "id": "block-28",
-      "block_num": 28,
-      "text": "Lap! a s 2 a ~~ ro) a Soa] fan] =] ta) 2 q fo] = \u00b0 Q = \u00b0 E bY)",
-      "bbox": {
-        "left": 7189,
-        "top": 4542,
-        "width": 37,
-        "height": 775
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 25.636363636363637,
-      "ocr_confidence": 41.90909090909091,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 23
-    },
-    {
-      "id": "block-29",
-      "block_num": 29,
-      "text": "rey 7) a g 3 oO d > 08 > ar .F 3 xe 93 \u00a32 on a",
-      "bbox": {
-        "left": 7332,
-        "top": 4631,
-        "width": 73,
-        "height": 688
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 39.77777777777778,
-      "ocr_confidence": 41.888888888888886,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 26
-    },
-    {
-      "id": "block-30",
-      "block_num": 30,
-      "text": "2 \u00ab We} r < uo\u201d a ) tee] : Fe \u2014 pW e 2 1S ya e 3 o x ws me}",
-      "bbox": {
-        "left": 2635,
-        "top": 4584,
-        "width": 194,
-        "height": 586
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 29.73913043478261,
-      "ocr_confidence": 43.73913043478261,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 25
-    },
-    {
-      "id": "block-31",
-      "block_num": 31,
-      "text": "we O\u2122: ae = es ery ss ae paws 45",
-      "bbox": {
-        "left": 3868,
-        "top": 4933,
-        "width": 77,
-        "height": 384
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 40.7,
-      "ocr_confidence": 31.4,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 29
-    },
-    {
-      "id": "block-33",
-      "block_num": 33,
-      "text": "-_\u2014 ee ee eee LS LL LL LL LLL LL ELLE LLL NELLA LEAL LLL LLL LL EL I LICL I SOC OA EEE CLE AA LCE LE CCEA OCOD, IO CT CCC OC OA SCA COLA EEF OL CC CET tt",
-      "bbox": {
-        "left": 3724,
-        "top": 5327,
-        "width": 3940,
-        "height": 19
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 18.738095238095237,
-      "ocr_confidence": 15.19047619047619,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 30
-    },
-    {
-      "id": "block-34",
-      "block_num": 34,
-      "text": "nm 4 N 4 i] Oo a & 7 ke 4 fQ rt ~ er ri bad fo] ee)",
-      "bbox": {
-        "left": 5076,
-        "top": 5349,
-        "width": 42,
-        "height": 788
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 29.263157894736842,
-      "ocr_confidence": 41.1578947368421,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 31
-    },
-    {
-      "id": "block-35",
-      "block_num": 35,
-      "text": "and co N \u201cY a wo se] ts [=} ow [2] g re) g i 4 te] LO * pd,",
-      "bbox": {
-        "left": 6318,
-        "top": 5353,
-        "width": 37,
-        "height": 784
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 25.75,
-      "ocr_confidence": 38.3,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 32
-    },
-    {
-      "id": "block-36",
-      "block_num": 36,
-      "text": "\u2014 rs] | ( ' | |! oem Co t | | wT <tj? fx, | \u2018 \u00a2 als 2 2 | C car Bi fo] A! \u00a2 By Ol. bs",
-      "bbox": {
-        "left": 6921,
-        "top": 5356,
-        "width": 70,
-        "height": 776
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 31.483870967741936,
-      "ocr_confidence": 49.193548387096776,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 33
-    },
-    {
-      "id": "block-37",
-      "block_num": 37,
-      "text": "\"36D HN ry) 8 =| 3} ad 3 pony hy rn) ad wn Ss . as 3 \u00b0 Neb pate) to O oo 2 W) So oo oi 5)",
-      "bbox": {
-        "left": 7447,
-        "top": 5358,
-        "width": 73,
-        "height": 781
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 25.06896551724138,
-      "ocr_confidence": 31.862068965517242,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 34
-    },
-    {
-      "id": "block-38",
-      "block_num": 38,
-      "text": "7; leeioenies eneiebenes elemmiiaies wis | lV / | | | sg | | | \u00bb | | 8 \u2014\u2014 S| 8 4 \u2014 \u20149 \u2014 \u2014-| \u2014\u2014 2 \u2014- \u2014 a , ae | S | / [ a | | | , 4 \u2014\u2014 ~ \u2014\u2014\u2014 / \u2014-\u2014 S eeeees ae di | / | | | | Sf | | | nr | | | oe w 4 (aU) | ho | L/w | | ! || : | || | | 17 \u201c : (4) <[ rp) lee | | ee ee =a | | | | \u00b0 \\i, [ 7 | Y) OG , if < < | \u00ab | . S 9 \u2014\u00bb\u2014 \u2014|\"*V\\\u2014 \u2014 \u2014 \u2014] \u2014- \u20143 \u2014 \u2014|\u2014 \u20143\u2014- \u2014| \u2014\u2014_3 \u2014 \u2014 [) \u2018 = \\ < < <f z lay | | | 2 | V 1 ) r 3 \u201d mM - | < | | 8 \u2014T eo SR eR eB ee oe We fo ot 3 | | | 3 lj: | tf",
-      "bbox": {
-        "left": 0,
-        "top": 5642,
-        "width": 3045,
-        "height": 3685
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 78.67796610169492,
-      "ocr_confidence": 48.93785310734463,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 35
-    },
-    {
-      "id": "block-39",
-      "block_num": 39,
-      "text": "lg S | SS) pan \\ RE | a",
-      "bbox": {
-        "left": 0,
-        "top": 5827,
-        "width": 486,
-        "height": 412
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 82.44444444444444,
-      "ocr_confidence": 41.44444444444444,
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 19.333333333333332,
+      "ocr_confidence": 64.16666666666667,
       "column": 0,
       "role": "text",
       "role_confidence": 0.4,
       "reading_order": 0
     },
     {
+      "id": "block-6",
+      "block_num": 6,
+      "text": "Legal Notices | Legal Notices | Legal Notices | Legal Notices | Legal Notices | Legal Notices Legal Notices Legal Notices : y CERTIFICATE OF BUSINESS | Chester Avenue, Bakersfield, Call- titious Firm Name fornia. UNDERSIGNED, does here-| | 2. That said hearing may be ad- ngroer certify that John Mickelson con. | Jouined from time to, time at, the z jucting an Advertising Board tore 2519 So. Chester Ave., City of Bak-| an: \u2018 f said",
+      "bbox": {
+        "left": 60,
+        "top": 132,
+        "width": 2011,
+        "height": 116
+      },
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 14.376623376623376,
+      "ocr_confidence": 73.49350649350649,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 3
+    },
+    {
+      "id": "block-8",
+      "block_num": 8,
+      "text": "Che ion rsfield, County of , State jeclare the cones. ot",
+      "bbox": {
+        "left": 1575,
+        "top": 219,
+        "width": 496,
+        "height": 32
+      },
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 11.636363636363637,
+      "ocr_confidence": 57.0,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 4
+    },
+    {
+      "id": "block-9",
+      "block_num": 9,
+      "text": "@ 0 \u00b0 m hearing shall California, under the fictitious firm| benefit Seanlihed if any, and the ; name of Ad-Mike Ei ind| assessments, if an: be levied. That sala firm is composed et the| Any\" aasessments\u2019\u201d made\" within hose and| zones of benefit established pursu-",
+      "bbox": {
+        "left": 341,
+        "top": 234,
+        "width": 1730,
+        "height": 80
+      },
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 11.934782608695652,
+      "ocr_confidence": 65.95652173913044,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 5
+    },
+    {
+      "id": "block-10",
+      "block_num": 10,
+      "text": "following persons, w! ad",
+      "bbox": {
+        "left": 1568,
+        "top": 287,
+        "width": 139,
+        "height": 21
+      },
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 9.25,
+      "ocr_confidence": 75.0,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 6
+    },
+    {
+      "id": "block-15",
+      "block_num": 15,
+      "text": "t}ant to said ing shall be levied TAFT _ SECT29ZISG OF THE ORDINANCE CODE OF KERN COUNTY) \u2014 /sdresses are as follows, ic| on all taxable property within such | 7 | | SECA T.31S., R.25E. MDB&M Blvd, Los A of benefit on an ad valore! WITNESS: my si a it this resolution shall be L icing bscaesiachi CALIFOR mtA aoa 1 oN MICKELSON acenaar fl once = \u2014 for three succes",
+      "bbox": {
+        "left": 315,
+        "top": 293,
+        "width": 1757,
+        "height": 90
+      },
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 17.36111111111111,
+      "ocr_confidence": 63.916666666666664,
+      "column": 1,
+      "role": "section",
+      "role_confidence": 0.65,
+      "reading_order": 7
+    },
+    {
+      "id": "block-16",
+      "block_num": 16,
+      "text": "STATE OF CALIFORNIA @ Weeks prior hear. . 2 sa, | ing in The Bakernfiea \u2018Californian,",
+      "bbox": {
+        "left": 1569,
+        "top": 367,
+        "width": 500,
+        "height": 42
+      },
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 14.1875,
+      "ocr_confidence": 57.4375,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 8
+    },
+    {
+      "id": "block-26",
+      "block_num": 26,
+      "text": "2 COUNTY OF KERN ) newspaper neral circulation RoI ES, SenRONES. y A A RE eg fh 'the agency. ! 1964, before me a Notary Public|June 8, 15, 22 3) | LEGEND in'aha\u2019for sald County aaa \u2018state, | =o commissioned [sat Gore, \u201cpecomaity appeared pketice, freee hereby t rete = seated ; \u2018wilt y the tr | | | | Act Usk AsmiouuRAL ZONE ibe cite sai ot\" ened \u201cPanne Sasa seribed to the within Instrument, me om | | i me ee oe coe gine clo Mh ea gg A-t | Ans A-t At 2 | ae ae, WH , \u2018I have hereunto. set| obtained at the Business Oftice of * 3 my hand and affixed my official|the District at 2000 24th Street, i seal the day and year in this cer- Nogeiomee California. Bids will tificate first above written. ress 4 ETH HAMMOND, prior \u00a2 t \u2018July a 1964, and will be He Notary Public in and for \u2018sald | publicly opened on cr about 3:30 iE | County and State Bist, of that, ata, My Commission Expires The Board of Trustees, Kern Rie R-T/A-1 A-1 13, 1968 | | June 8, 15, 22, 29 (6-30) | Za unson_|Rt BEFORE THE BOARD OR DI- a Rt Ro aN | le | count {WATER AGENCY i wy of: wag | | ig RING ESTABLISH",
+      "bbox": {
+        "left": 65,
+        "top": 389,
+        "width": 2008,
+        "height": 337
+      },
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 17.84,
+      "ocr_confidence": 59.013333333333335,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 9
+    },
+    {
+      "id": "block-29",
+      "block_num": 29,
+      "text": "In_ th 5 HEAL TO. AO At Ast me CERTAIN ZONES OF BENEFIT | ah a AND, MAKE ASSESSMENTS Aa af \u2014 2D eereat AS) 7 4 1, EDNA PURVINES, Secretary oe | | i of ithe, Board er ey of, the | CO. ~ ater the | Whom A-t A-t A-t | Aa ~ Sou MF Bare eeete er horse, ~, ae. 9 hereby certity that the following otic n | we Feroluton,\u201c\u2018propored. Wy Direetr| the undersigned \u201cproposes to ell 1 i ryant, s\u00e9conded by Director Cur- | alcoholic beverages at the premises, T.31S \u2014R.25 E. fen was duly Passed and adopted| described as follows: 24985 Stock- official meeting iereot this ein Oas| eticg Eotuaat te eaiaee woeen ts quests DY the following |tion the undersigned is applying to AYES: Bottortt, Gianopulos, Cur-| rece \u201cControl for iseuanee ete, By original application of an alcoholic",
+      "bbox": {
+        "left": 60,
+        "top": 695,
+        "width": 2016,
+        "height": 233
+      },
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 18.186206896551724,
+      "ocr_confidence": 56.00689655172414,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 10
+    },
+    {
+      "id": "block-35",
+      "block_num": 35,
+      "text": "_ 19. beverage license (or licenses) for | | | , [SALE BEER \"anyone desiring he Board |Drotest the issuance of such Il- Kern ense(s) may file a verified pro- these. premises S nN",
+      "bbox": {
+        "left": 68,
+        "top": 923,
+        "width": 2010,
+        "height": 76
+      },
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 12.323529411764707,
+      "ocr_confidence": 72.70588235294117,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 11
+    },
+    {
+      "id": "block-38",
+      "block_num": 38,
+      "text": "Agency Act/| this notice stating grounds ipa de- in part that for the por-| nial as provided by-law, \u2018the pret ments pursuant|jses are not now a were tor the",
+      "bbox": {
+        "left": 1643,
+        "top": 1026,
+        "width": 434,
+        "height": 56
+      },
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 14.172413793103448,
+      "ocr_confidence": 67.17241379310344,
+      "column": 1,
+      "role": "text",
+      "role_confidence": 0.4,
+      "reading_order": 12
+    },
+    {
       "id": "block-40",
       "block_num": 40,
-      "text": "Bra 3 sae\u201d Fase mma ee 23",
+      "text": "tear fi of alcoholic beverages. \u2018The",
       "bbox": {
-        "left": 5772,
-        "top": 5729,
-        "width": 152,
-        "height": 261
+        "left": 1764,
+        "top": 1066,
+        "width": 314,
+        "height": 37
       },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 70.85714285714286,
-      "ocr_confidence": 24.285714285714285,
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 17,
+      "ocr_confidence": 60.5,
       "column": 1,
       "role": "text",
       "role_confidence": 0.4,
-      "reading_order": 36
+      "reading_order": 14
     },
     {
-      "id": "block-41",
-      "block_num": 41,
-      "text": "> (as O po Z iL > <",
+      "id": "block-112",
+      "block_num": 112,
+      "text": "1 AN ORDINANCE OP THiz BOARD by the Board of Supervisors of the Supervisors of the County |take effect and be in full force on| the same. Sacies sella\u2019 tarantino (COU \"TER full-color pictorial cloth; seven ing of two (2) sections, was duly\u2019 JOHN HOLT DOES ORDAIN AS FOLLOWS: lof the members of the Board of| 7287-156 hereof ig hereby amended|June 22. \u00a2\u00a2 toon County Civic Center, Truxtun ana ington 4, D.C. CLASSIFIED AD INDEX 1 I 3|Business \u00a9; 6| Business 0; i 6/0 i Services 10|Help Wanted\u2014Male \u201412|Help Wanted\u2014Female 13] Situations Wanted\u2014 ews| us ini) permanent ni lakers \u2014 | saie Just north of Bi Years experience, partilme or| $3 pa ee SS. Lost\u2014Found\u2014Strayed of\u201d ip abil. | waving fie nda a \u2018Cor- Money Mo Baer Oo Be \u2018hone \"TE 1-738. \u2018PA 22671, 281 | 300 OTN ined rn ay gare, Taint: | JOBS LAWN SERVICE, free_esti- Personals Bet Beauty\u201d Salon, East Bakeraiel,| Tural| resume tor Shasta County: nitie Co, | Mates, complete maintenance, Phone Financial Post Office, Box 818, Redding. 21/3260. Real Estate = : 4 3 FIRB; \"incase iets, ose Sewer Cleaning Service. Fa 52%, Bosinese Opporianities Gomer io fabs Oya ee ae Peemresneamera : 5 aa gation, Ample, barking, Past, his-|training available. Call FA 5-914 or ~~ WESTERN geu| a Fire and Casualty EXPERT painting. oes Tra Bi fn nowt Se A ee Chea 3 SAtd ERIS Ge | Eraelonaient 4f| Full or part time nr, fast work. Free esiimates. Eat 6-709 UY CLARENCE THIESSEN service, station for lease.| Contractors and Builders ig Py yy ng ee ST seen Modern, maltocated siston, which picy NTED\u2014cafeteria and snack ma REAR ee Occupational. Services \u2018Monday, \u2018Tuesday, (Of Teal estate foans. EM 65155 evenings gery staton a Agenc' Personnel. Must be eat and efficient | x floors, \"wash Windows a Help Wanted\u2014Agencies 11 | Wednesday, Friday and 20 Chester Aven TPE TC ga7yg| MAYATR closed. Lats of demand) perience. preferred Dut not necet-| JOBS AVAILABLE NOW FOR only et See | walls. FA S70 Bale Wanted Male = nae Phone FAs rows eres fo ot eg aE ee ae 4 ol EXPERIENCED | PERSONNEL |SHARING, RETIREMENT. MAXI ani \u201cavailable \u2018aot at ite 36th PAINTING oterior, exterior, At Eee Pam female He re TS Sl at GA we ig ee teas BR FS. Sl nce ao om to Sl, Se, yee eon, ee eee BSS \u2014Sr 15,000 to invest i 1 . . AY tuations 8 fated Mae x6 (be, Caravan Inn, 1622 Union Ave.|and seconds. Free appraisals and business. Write 1127 Portesvella, Seestiniat expert typing, s3es) THURSDY Eatin = no Broa H Yes ee elem fat ao A 0, DRIVE-IN Bw 23 Scat ee het. Stang Sn For Les-Found-Sirayed 2 5 5.3225 64-tf) ONE OF THE CITY\u2019 slay PLETELY equipped remodel \u2018and casualty, \u2018work gu For Rent\u2014Room With Board fees eo Tons,\" Now EMOYING THREE |Giee \u2018cheat IEE Gee eel ee hee Cae a ro me For chihuabon with, & Diack mask, TOME, LOAN FIC BUSINESS. A\\ ARKING. |tion, ideal for couple, feason \"for| pu \u2018tltieae, airactive To ao For Unfurnished 31 | turquoise collar bag been] CLEAR YOUR BULLS AND REED 914.000. Sal stalin. \u201cGood\u201d terms. EX) Le Are ith \u20183250 Ward EXPERIEN PLE SRE a For a Se Bid o'st._ \"ae IR CREDIT IN GOOD STAND-| 4\u00b0\", pence THIESSEN $5505 after 6, REMOUEENG, plumbing, earpen- Fer HeotApiss Unturaished \u2014 2ltog\u00a2 \u2014 Tan and baal Garmas| ete > AND ORD LOANS| ay Se FA 44947/ FOR LEASE\u2014Modera bay _serv.| set moe, week 3201 F S be work record ta eae, oa tering, | electrical Patios. For Rent\u2014Apis, Furnished 224 eee Getting of Furar| ARien agheule on 3a Bee ee team ee aise t. Sra asa\u201d Ay ne ie 7 reward. Me. | $s \u2014\u2014\u2122| oe Oil Co. P.O. | plies Re a ee For Hent\u2014Farm Land 24| Phone 3068165, wilt you Pymia 7 Box 107is Bakersfield, Cat.\u201d ri] A\u00b0comting cients Gismiet FA 5-725] \u2018ous days,| PAINTING, ee 3 | (oat\u2014Bince and tan Corman ther: \u2018Years with estab- 53 = | was 2 a ee ee mefRy ass Gees, wom Se Eat a al ccrenms Me a . Wanted to Rent\u2014Apis Serene around neck on PH 25) furnished. Reply in \u201cstrict \u2018config: 72 2217. \u2014__ ac a bay Jn person. CN. ohnston fon Bad st. eee ce ma Nien iced re este Wanted to Buy\u2014Prop. 30| LOST\u2014Ne celkhound puppy. 5,098.50 % \u2018MR, THOMAS, 327-3333 $100 week plas) oe Smt 0 __ FE Ee eniy Beek moped |\u201d c rama more weary. |perug ie eee Bo Oe SL oe Young Men roperty fefar, or fatrmaiionTeading to hs| p' RESTAURANT for sale\u2014Excellent| ready\u2019 installed. Ve | za: | Bo 300 (00 For Sale\u2014Lots Saree See e-194\u00a2 \u2018to $2.73 hour spare time. Work\u2019 evenings 11| Cleanup, hauling. EX $-9538, 366-0429. For Sale\u2014Unimproved Land complete auto repair. faly equipped | op omer | Saleumeny inde and oat ot pl Sta 5 v spa. |ROUEWEE oer Swi ar Sale\u2014Unimor busines crtablshed, Buonlent ocx Schools\u2014Instruction 7) vaseus. ial: fervieeetbalshed, fod, drug and CARPENTERING, remade. ot ted to Buy Automobiles yo ag ee . Graduation -_POrter 2475, MeKitt vy SER Ssonotee Sevier S| orsonals Sle Ea eel eens | cop pammees i aMOMRSER AMOUR PDAS, | ae fae Sen | MEDICAL ae ae ars ut ae oe tae ponies, inclnding Fe | erience, and one\u2019 year \u2018supervisory| ence, heceasa | Sat-r08 WILL anyone witnessing automobile| mares\u2019 and stallions \". ALL NEW. Soca se Sevoncecie nce. fersonnel office, | accu 7 Farm Equipment Sion ee Suna Sat Th a amaee | Copper Princess, a sorrel with colt TMINUTE WASHER Heip Wanted\u2014Male 12) diy tai: ae ee ee Building Material \u2018| colision om June 3 af 1 p.m. carner| COPPet, We have installed over 200 coin) EE Furniture, Pixtures HY Please phone Mrs. \"McGuire, FX x. King, color sorrel laundries in Southern Welders Spenaeaanaeannanansaanmmanaanmmanaaadl \u2018comy carpen- For Sale\u2014Miscellaneo BPR Palomino, cellent bank references. Cali or|2_ passengers, Hel sis ing, Diveprint_ ram ts and Equipment a eae = =, \u201capple, will Write aie ph % UGK Driver, Diesel class Ay Tocal| With, over 3, years experience. $3.26) Help Wanted\u2014Male, ier pullers said individuals, EM mene. S68 |$30 OR MORE per day for man or Beweet cet 4 \u2018DOWNTOWN ao en for growth.\" Very reasousthe, tease tii | Co. Post Oitice, Box Sim, Redding. ROEBUCK & CO. |= __ aioe gi Wanted \u201csiscellaneous S| Bae, doumtoms, ero, Bess Sv\" Lie Princes of Shand Rome, | Peat. Phone \u00a5A 2990 for Gta | mane | CT eGrNeRS for \u2018County af| HOS Opening for | seme experience required. Ail others Annooncements 1) eee an Sygeeht|Chetaat Dalen aller \u201cgrey en Services 10 | Siacera: Calforna\u2019 State rosea ic} Blense donot fall Call between 3 Situations Wanted \u2014 i oe 438) Paper, will accompany sil. horses INVENTORY BQUSE (office cleaning. Depend.| SiS pis. ELT.\u201d ceriifieate and. 2 Brake Peso re cobs eames Fem 17 \u2018Water| form \u2018ot. verification, mi OF SUPERVISORS KR \u2018THE|County of Kern, State of Callfor- aos Kern, State of California, |and after the 9th day of July,| Section 2. Section 7297.156.1 is stie ts 1 that Wi full-color illustrations, present- Announcements VALIDI Re (offers ot] IF YOUR HAIR is \u00abproblem, see OFFICE BUILDING for rent or| WANTED \u2014 Bookkeeping accoutts,| SOMiE DEALERS earn more than \"ESCROW OFFICER Male 16 ip Wanted Fer | eS ES A et acer. able\u201d to person z ies APPLY eet, Std Work, Tease ferences. \"Cal N INVESTMENT ee eee % janted to Rent a0. 6 \u2018account i + For Sale\u2014imp, Sub. Property 38) a\u201c FA EX 8.0451 B: an. Sos nen ery\u2019, attractive,| pinance trainee, 23 10 27, DEPENDABLE 4 \u2018OF proved Lan various, . CARPENTERING, $e ee 54 \u00e9aou|_______assjcnmmetic, route, 4, hours, a. day-|titiio Gray, 5007009 or FA sa Radios and Appliances Been Bakeratic call EX S208. Bex Per 3 ach we oti Female 14) 8 Fruits\u2014Vegttables\u201dshrube Pa an! you. Pron. Write Me. BAL| = Fourwheel\u2019\"Smith wagon, 6pony| only. store on main artery| transportation, zeae Serene. tame iste a ein , \u2018ADOPTED W THIS FORM BY RESOLUTION OF p in accordance with the) \u201cined, {t COUNTY 01 N, STATE OF | nia, at a regular meeting of the| (SEAL) 1964, and prior to the expiration |hereby added to the Ordinance) of the territory lying within Sec-|certain zones of benefit and levy | ation page. 544 294x456x Income Properties ee t| pay, $1000.\" Call\u201d FA. 7-1651 of| For information on lease, call Wasws| ,\u2122arried 0b t al EXTRA CASH | ste, | Regular, weekly of For Exchange\u2014Property FUL, as or part time, take ox-| aoa. 2 ace eae epee set Friday \u2018R a PAINTER needs work, Men! Here\u2019s News!|te zs om Sos RE 'ae avi tse aa one Rept parka Ne oo |\"\"aomes conten SERVICE (set, Ret ase camera\u2019 Eee| _,,MECHONIC |Help, Wanted\u2014 oes oa, ive a ; CoMMIssiON OF THE COUNTY OF KERN, SraTe OF CALiro cauironwa, benefits and, for e, may CREIFORNTAN CONCERNING| Board of Supervisors held on the] ATTEST: of fitteen (15) \u2018days. from. the| Code of the County \u201cof Kern to Uy and 18 of T.21s.,|sesesements pursuan to . a and Ind. write 2001 Union. De Watson \u2018Realy, FA 7Si1 \u00b0\u00b0 Welder, out of town, $250 For boat, car, vacation, ete. In| jnt company\u201d FA vier py a new \u201clawns, For Sale\u2014Automobiles reasonable, \u2018Take ders and deliver, average $3 to 94 cor ceaeral_ poaseqori, Mom ay a CED, mow, edge, clean: Livestock Riceland Queen, PPI bar [i anche omnes | Str ura, 10 years nel \u2018amous Vanilla herpess Joving good business. LERS matact Personnel Office, Mad-| QUALIFIED B ME- | Seca as oe oe establish zotien of benefit reflecting sume 99 23\u00b0 AMENDMENT OF CHAPTER 1,| 9th day of rg \u2018Toes, by the fol- VERA K. GIBSON passage ereot she shall be published|read as follor B.&M., as more par-| 14.2 of the Kern Count 7/16 inches. Send $1.00, plus 10 For Sale\u2014Trucks RBA building, (Call FA 47771 or TE| Write EMPLOYMENT AGENCY Spe ay rh Friday, 8 to 4 Live 8 \u2018and Supplies 5 | mighta. supermarket. Excellent opportunity | estimates. White, 671-2443. to: Shasta Title y Nunn-| Bush Shoes | _ EA! nesses for above. Saddies,_ brides, LERS REPAIRED, painted, and | {1s Cocaty EXPERIENCE, a | K DECEMBER 1963, ei venefit resulting, t9| a . DIVISION 1, PART 7 OF THE| lowing vote, to-wit: inty Clerk and ex-Officio bnee in \u2018The. Bakersfiold\u201d Califor-| SECTION \"7297.156.1. TSTAB-|ticulatly act forth int the ereeied | AEeNcY Act: and that \u00ab cents for mailing to The Bak- \u2018wo H WHEREAS said Section 14.2 also|\\(/i ORDINANCE CODE OF THE, \u201cars: Holt, Fairbairn, Webb, Sion of the Board of Supervisors| nian, a newspaper of ponerel cit: LISHSEN'T OF PRECISE ZONING | and revised zoning map attached ec ce oe Se e | | | | | | fle a lage! provides: that \u2018no. asgessrme neha) Window peppered SOUN Ni, | Salzer culation, published and printed in| REGULATIONS IN CERTAIN |to this ordi and made a part mail be held on july 12, 1964, a\u00a2|erstield Californian Information ee \u2018TivE TO ZONING MAP #140,|\" NOBS: N THE BOARD OF SUFERVISORS|the Comty of Kern, State of AREAS. The official land use or |of thie Chapter an though fully set! 19:00 AM. at the Chambers of|Bureau, 635 F St., N.W., Wash- sernsenycommry ru tm orrcut ome mar mas |i se\"ts'UA'n \u2018P| hoy gt York's Shoes, 404 Bale The following ordinance, consist-| | AESENT: None. OF THE COUNTY OF KERN| California, together with the names| zoning map referred to in Section| forth he t length the pour of, Supervisors, Kern\u2019 4 fous As 5 intends to do 80 a1 a public * | suena lvisth LAKE | | | sei LR Rg i cate oh Yee Sk 3 SPONNAE. TE COORTY OF RENN, OF TUE OTM CF eumENNORS | SDS! fay, hour and place wi ere \u2018GF THE COUNTY OF KERN, STATE OF CALIFORNIA, AT A REGULAR ail interested persons may appear| \u20acT St., putting seven BB holes | | | poll gn ig nd on or OECEMGER 1963, ne pe heard and ern County| #2 a window. This occurred H | VEO pase Water Agency has executed \u00ab con-| sometime Thursday night. i . . ae smh the State of California \u2018or obtaining water | | | | | dine way\" Sa.) TODAY'S ROOKLET OFFER wee a bursiant to the provisions| Any child will cherish his own said 8 2 for establishin | | | | | ae ready sone 2 for establishing |copy of the Children\u2019s Rainbow KERN COUNTY PLANNING COMMISSION ow He,\u00bb ag rr ne,|NeW Testament with Psalms. 4. regular! d and adopted Chat f the Board of | Section 1. This ordii hall] Supervis jeeeea de cane ee ames) vere: ee Jand regularly passed and adopte hairman of the of ection 1. This ordinance shall) Supervisors voting for and against|in order to ad a | DIRE CTORS S| full i ;",
       "bbox": {
-        "left": 6809,
-        "top": 6294,
-        "width": 78,
-        "height": 518
+        "left": 45,
+        "top": 1066,
+        "width": 2044,
+        "height": 1458
       },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 58.625,
-      "ocr_confidence": 63.375,
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 19.08217270194986,
+      "ocr_confidence": 51.161095636026,
       "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 39
+      "role": "penalty",
+      "role_confidence": 0.75,
+      "reading_order": 13
     },
     {
-      "id": "block-42",
-      "block_num": 42,
-      "text": "> <o] N Ww Leo} 5 f~| a > CY) > > on] > b v4 nn x]",
+      "id": "block-113",
+      "block_num": 113,
+      "text": "\u2018EXCELLENT PLOYEE BENEFITS. EXCEL. |Our SEARS OUTSTANDING _ EM- LENT OPPORTUNITIES FOR -",
       "bbox": {
-        "left": 7113,
-        "top": 6167,
-        "width": 35,
-        "height": 598
+        "left": 1427,
+        "top": 2509,
+        "width": 237,
+        "height": 56
       },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 21.444444444444443,
-      "ocr_confidence": 34.44444444444444,
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 12,
+      "ocr_confidence": 63.69230769230769,
       "column": 1,
       "role": "text",
       "role_confidence": 0.4,
-      "reading_order": 38
+      "reading_order": 15
     },
     {
-      "id": "block-43",
-      "block_num": 43,
-      "text": "B 2 it] oO x 1 | n fe & E < fa ~ < Sal n Al look",
+      "id": "block-115",
+      "block_num": 115,
+      "text": "Edgerton Shoes Now at Ralph's",
       "bbox": {
-        "left": 5419,
-        "top": 6166,
-        "width": 44,
-        "height": 785
+        "left": 77,
+        "top": 2506,
+        "width": 173,
+        "height": 71
       },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 34,
-      "ocr_confidence": 49.0,
-      "column": 1,
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 26.4,
+      "ocr_confidence": 81.8,
+      "column": 0,
       "role": "text",
       "role_confidence": 0.4,
-      "reading_order": 37
+      "reading_order": 1
     },
     {
-      "id": "block-44",
-      "block_num": 44,
-      "text": "Ww to i=] od =| 2 > v 'y) Te) ond Te] b pat o x] |",
+      "id": "block-116",
+      "block_num": 116,
+      "text": "\u2018than SEE THEM TODAY 65-64. Alvin 2782 Tangerine! 1523, 19th 283 \\ eee",
       "bbox": {
-        "left": 4355,
-        "top": 6352,
-        "width": 52,
-        "height": 527
+        "left": 96,
+        "top": 2566,
+        "width": 487,
+        "height": 42
       },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 21.235294117647058,
-      "ocr_confidence": 48.0,
-      "column": 1,
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 25.076923076923077,
+      "ocr_confidence": 61.0,
+      "column": 0,
       "role": "text",
       "role_confidence": 0.4,
-      "reading_order": 40
+      "reading_order": 2
     },
     {
-      "id": "block-45",
-      "block_num": 45,
-      "text": "Bree go 2o",
+      "id": "block-118",
+      "block_num": 118,
+      "text": "HAVE ant able ey 2s \u201cscan \u2018St. be \u2018Apply in Person fontract adds four, income, will BABY SITTING, ight",
       "bbox": {
-        "left": 3910,
-        "top": 6778,
-        "width": 268,
-        "height": 169
+        "left": 1186,
+        "top": 2544,
+        "width": 841,
+        "height": 57
       },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 66.33333333333333,
-      "ocr_confidence": 32.666666666666664,
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 26.63157894736842,
+      "ocr_confidence": 49.63157894736842,
       "column": 1,
       "role": "text",
       "role_confidence": 0.4,
-      "reading_order": 41
+      "reading_order": 16
     },
     {
-      "id": "block-46",
-      "block_num": 46,
-      "text": "a emimmieietnnrnenmmnecmnesseeemencnpe tem ec am _ ee, See Ee ee Eee",
+      "id": "block-134",
+      "block_num": 134,
+      "text": "t| mates eu eas. OT \u201coe rt ax Ie STREET. 985 Street, Ya ction, month. aie STUCED esl RE, Si veage ua aes Trsegured fivefigure income sinual| S325 \"teiste int \u2018cPendable. Ft Final 4 Financial \u2018eect! Coe ee ees Sears Roebuck \"SRE ReiEER nom | alee bays at 6% . HOME LOANS 6% Service ofall \u2018ypes of real eta beet, = ae im Seca eee! areata\u201d ae fe ae FOR CONSTRUCTION, PURCHASE, x REFINANCING OF HOMES, on See iF Teh cae hour RAD DEEANG, AWD ,OActNEIxG, SHAFTER: ASCO, MCPARLAND] song Galtorsia Ave. FAY 7a01 Delicatessen nical background not require. | S09 L1'8 to. i2 a.m. SEARS BY MEASON OF SALE OR REFINANCING\u2014INTEREST HATE 3-84f| Excellent equipment, room for ex- ee USUALLY 6 PER CENT. TARPAL ESTATE LOANS |Panson. Good lene. \"Priced First Federal Savings CORON SHR HEAT = \u2014_\u2014\u2122 over. te : gs & phn \u2018Ave., Phone \u201d\"s eon ee Rand Employment potion. Hecume of| MEAT : ioe : QUTTARLE SOGHETY Fama | SLA\"G,anele, vem, ma sory Loan Association of Bakersfield Lanier Real NS. wate gid 1815 2st FA 7-4848 apy time \u2018ar \u2018as! Secretary, ght ato \u2014\u2014\u2014\u2014_\u2014_\u2014__\u2014\u2014\u2014 1517 18TH STREET FA 44773, P12 ~ Real Estate loans S|Real Estate looms S| 4 Satie ete eat st ee mee S| Route Sa Salesman U \u2018ventory, \u2018cash. Write F.0. Box| Beer Parlor Order clerk, good on phones, \u2018Opportunity for advancement Be 24) excelent ood potentiat| General\u2019 office, asic bookieepiag [oo dag\u201d ey Ue Ft Real Estate Pua camomen mon en: | Pred for gtk eae sonia, ier 150, ach I ce scare LOANS Esa teay fe! ca Cafe Partin \u20acictap M008 oar| Proeeele 1 FOR YOU GUYS Qeiness? Requirements: ae ad for Refinance, Sale or Remodeling jit tee win eae mera sf |e Sea i ae Bae Sine | Grae sos Stnnten of. hour eres Anny 0 on Single Family Homes sernia_Ave. Call FA 3499. 351 say uses tetvein, establiehed heathen: 8 INTERVIEWS fommission in : a ag ee \u2018credit, industrial where sell co $7, NICELY furnished, clean, cool, John J. Wiebe STORE BUILDIN Feedage A Fok 9 (Bras hei te AGENT s Sale or Lease ae \u2018 \u2018WATERS, INC. \u2018CAMP COUNSELOR over 2 a \u2018benefits:| LOVELY air cooled, quiet, privacy, \u2018THE UNITED SAVINGS AND LOAN ASSOCIATION 20 \u2018su #r. FA 17-8433 2110 Lotus Lane bor bng = \u2018experience. 5 be Sn nN emma ng",
       "bbox": {
-        "left": 3712,
-        "top": 6954,
-        "width": 3952,
-        "height": 20
+        "left": 51,
+        "top": 2557,
+        "width": 2034,
+        "height": 578
       },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 16.363636363636363,
-      "ocr_confidence": 17.181818181818183,
+      "layout_category": null,
+      "layout_score": null,
+      "avg_char_height": 25.67766497461929,
+      "ocr_confidence": 44.67766497461929,
       "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 42
-    },
-    {
-      "id": "block-47",
-      "block_num": 47,
-      "text": "ae 4 tea oN Pa oot) He 530 was w Ps o> t* gO yo. a3 pois 28 mo A. 20 Ea ei 1)",
-      "bbox": {
-        "left": 3927,
-        "top": 6976,
-        "width": 74,
-        "height": 787
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 35.125,
-      "ocr_confidence": 38.5,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 43
-    },
-    {
-      "id": "block-48",
-      "block_num": 48,
-      "text": "i =) \u00a5 C 4 < D > 7] ; ) 3 ] =| 3 \u00bb",
-      "bbox": {
-        "left": 4219,
-        "top": 6998,
-        "width": 18,
-        "height": 760
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 24.5,
-      "ocr_confidence": 47.3125,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 45
-    },
-    {
-      "id": "block-49",
-      "block_num": 49,
-      "text": "tw ov. 3 a) a ba \u00b0 \u201d rf a 5 2 \u00ae be % n a a i) [o7 = <",
-      "bbox": {
-        "left": 7421,
-        "top": 6983,
-        "width": 46,
-        "height": 779
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 25.681818181818183,
-      "ocr_confidence": 50.27272727272727,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 44
-    },
-    {
-      "id": "block-50",
-      "block_num": 50,
-      "text": "Do Bes UES ayo, nu > 96 ' omit neo",
-      "bbox": {
-        "left": 6192,
-        "top": 7620,
-        "width": 234,
-        "height": 144
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 31.8,
-      "ocr_confidence": 33.7,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 46
-    },
-    {
-      "id": "block-51",
-      "block_num": 51,
-      "text": "ne i - ee",
-      "bbox": {
-        "left": 4318,
-        "top": 7768,
-        "width": 3346,
-        "height": 17
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 4.5,
-      "ocr_confidence": 15.25,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 47
-    },
-    {
-      "id": "block-52",
-      "block_num": 52,
-      "text": "> \u00b0 NI 3 \u2014 = n 4 4 4 4 \u00b0 > 2] = > 2) 4 I > rc] 4 a 4) < Y _ D 4 D -<_",
-      "bbox": {
-        "left": 7192,
-        "top": 7791,
-        "width": 19,
-        "height": 775
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 16.161290322580644,
-      "ocr_confidence": 44.45161290322581,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 48
-    },
-    {
-      "id": "block-53",
-      "block_num": 53,
-      "text": "= ~] NI 3 C 4 < > 1 >| 97",
-      "bbox": {
-        "left": 5754,
-        "top": 7795,
-        "width": 19,
-        "height": 780
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 24.09090909090909,
-      "ocr_confidence": 40.90909090909091,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 52
-    },
-    {
-      "id": "block-54",
-      "block_num": 54,
-      "text": "| aE , \u00a399 t]o & St: ES 3 oek te [0g = ae S68 \u2018Orn ge\" a3 VAS Bee 828",
-      "bbox": {
-        "left": 5097,
-        "top": 7795,
-        "width": 144,
-        "height": 783
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 50.333333333333336,
-      "ocr_confidence": 35.57142857142857,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 50
-    },
-    {
-      "id": "block-55",
-      "block_num": 55,
-      "text": ">] > 1 \u2018 > > ? . 4 4 J",
-      "bbox": {
-        "left": 5978,
-        "top": 7795,
-        "width": 14,
-        "height": 677
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 23.636363636363637,
-      "ocr_confidence": 51.54545454545455,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 53
-    },
-    {
-      "id": "block-56",
-      "block_num": 56,
-      "text": "ee sy} > 7] o) = R a re v CN < iy \u2018s] a \u2018-) o a",
-      "bbox": {
-        "left": 4878,
-        "top": 7795,
-        "width": 36,
-        "height": 778
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 30.555555555555557,
-      "ocr_confidence": 24.72222222222222,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 49
-    },
-    {
-      "id": "block-57",
-      "block_num": 57,
-      "text": "\u2014< \u00b0] N j : ) 4 4 ; >] 4 ) \u2018 ( : ; )",
-      "bbox": {
-        "left": 5265,
-        "top": 7795,
-        "width": 14,
-        "height": 778
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 19.88235294117647,
-      "ocr_confidence": 50.529411764705884,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 51
-    },
-    {
-      "id": "block-58",
-      "block_num": 58,
-      "text": "5 5 \u2018me oY i) a & nN 9 iid a o 4 oa x - < to a8 oH aren iJe) Q vata an om a mi pe hj.c poor) eer ets Obtee wn i",
-      "bbox": {
-        "left": 7312,
-        "top": 7798,
-        "width": 110,
-        "height": 1582
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 36.05555555555556,
-      "ocr_confidence": 38.19444444444444,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 54
-    },
-    {
-      "id": "block-59",
-      "block_num": 59,
-      "text": "rr rp nt re eg ee egeenngenenpemneneee\u2014eem-ee \u00abaout tere ee > senses lm tt nl i a te OC A CE A A LES LL AL I A A CC AT CD tt ED",
-      "bbox": {
-        "left": 3697,
-        "top": 8583,
-        "width": 3681,
-        "height": 18
-      },
-      "layout_category": "image",
-      "layout_score": 0.72,
-      "avg_char_height": 17.11764705882353,
-      "ocr_confidence": 19.441176470588236,
-      "column": 1,
-      "role": "text",
-      "role_confidence": 0.4,
-      "reading_order": 55
+      "role": "penalty",
+      "role_confidence": 0.75,
+      "reading_order": 17
     }
   ],
   "assets": [],
-  "ordinances": [
-    {
-      "title": null,
-      "sections": [],
-      "penalties": [
-        "Tet nr N a wo Sa o> ba jc] tee \u00a9 Be foo] $ bo?) * 63}"
-      ],
-      "scope": null,
-      "confidence": 0.6
-    }
-  ]
+  "ordinances": []
 }

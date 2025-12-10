@@ -2,9 +2,10 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
-from typing import List, Dict, Any
+from typing import List, Dict, Any, Tuple
 
 import cv2
+import json
 import numpy as np
 from PIL import Image
 import pytesseract
@@ -69,8 +70,8 @@ def run_ocr(
     tsv_output_path = Path(tsv_output_path)
     ensure_dir(tsv_output_path.parent)
 
-    img = Image.open(image_path)
-    config = f"--psm {psm} --oem {oem}"
+    img, _, _ = load_image_with_gray(image_path)
+    config = f"--dpi 300 --psm {psm} --oem {oem} -l eng"
     tsv_string = pytesseract.image_to_data(img, config=config, output_type=Output.STRING)
     tsv_output_path.write_text(tsv_string, encoding="utf-8")
 
@@ -110,23 +111,40 @@ def run_ocr(
     }
 
 
-def detect_layout_cv(image_path: str | Path) -> List[Dict[str, Any]]:
+def load_image_with_gray(image_path: str | Path, max_dim: int = 3200) -> Tuple[Image.Image, np.ndarray, float]:
+    """
+    Load image, optionally downscale to max_dim on the longer side, and return PIL RGB image,
+    grayscale ndarray, and scale factor applied.
+    """
+    img = Image.open(image_path).convert("RGB")
+    orig_w, orig_h = img.size
+    scale = 1.0
+    longest = max(orig_w, orig_h)
+    if longest > max_dim:
+        scale = max_dim / float(longest)
+        new_size = (int(orig_w * scale), int(orig_h * scale))
+        img = img.resize(new_size, Image.LANCZOS)
+    img_arr = np.array(img)
+    gray = cv2.cvtColor(img_arr, cv2.COLOR_RGB2GRAY)
+    return img, gray, scale
+
+
+def detect_layout_cv(gray: np.ndarray) -> List[Dict[str, Any]]:
     """
     Lightweight OpenCV-based page segmentation producing layout-like blocks.
     Categories: text, image (graphics/maps/photos). Scores are heuristic.
     """
-    image_path = Path(image_path)
-    gray = cv2.imread(str(image_path), cv2.IMREAD_GRAYSCALE)
     if gray is None:
-        raise RuntimeError(f"Failed to read image for layout detection: {image_path}")
+        raise RuntimeError("Failed to read image for layout detection.")
 
     # Adaptive threshold and dilation to fuse text lines into paragraphs.
     blur = cv2.medianBlur(gray, 3)
-    binary = cv2.adaptiveThreshold(
+    binary_inv = cv2.adaptiveThreshold(
         blur, 255, cv2.ADAPTIVE_THRESH_MEAN_C, cv2.THRESH_BINARY_INV, 35, 10
-    )
-    kernel_text = cv2.getStructuringElement(cv2.MORPH_RECT, (9, 3))
-    dilated = cv2.dilate(binary, kernel_text, iterations=1)
+    )  # text -> 255
+    binary = cv2.bitwise_not(binary_inv)  # text -> 0 (ink)
+    kernel_text = cv2.getStructuringElement(cv2.MORPH_RECT, (7, 3))
+    dilated = cv2.dilate(binary_inv, kernel_text, iterations=1)
 
     contours, _ = cv2.findContours(dilated, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
     height, width = gray.shape[:2]
@@ -139,21 +157,23 @@ def detect_layout_cv(image_path: str | Path) -> List[Dict[str, Any]]:
         if area < min_area or w < 20 or h < 15:
             continue
 
+        region_bin_inv = binary_inv[y : y + h, x : x + w]
         region_bin = binary[y : y + h, x : x + w]
         region_gray = gray[y : y + h, x : x + w]
-        white_ratio = float(cv2.countNonZero(region_bin)) / float(area)
+        text_density = float(cv2.countNonZero(region_bin_inv)) / float(area)  # proportion of foreground text
+        ink_density = 1.0 - float(cv2.countNonZero(region_bin)) / float(area)  # proportion of dark pixels
         intensity_std = float(np.std(region_gray))
         aspect = w / max(1.0, float(h))
 
         # Heuristic classification: dense/varied regions -> image; otherwise text.
         label = "text"
         score = 0.6
-        if white_ratio > 0.55 or intensity_std > 55 or area > width * height * 0.12:
+        if text_density < 0.02:
+            # Very sparse/noise
+            continue
+        if text_density > 0.55 or intensity_std > 55 or area > width * height * 0.12 or ink_density > 0.6:
             label = "image"
             score = 0.72
-        elif white_ratio < 0.06:
-            # Likely noise or solid background; skip.
-            continue
         elif aspect > 5 and h < 30:
             # Long rule lines; treat as separator, skip.
             continue
@@ -178,12 +198,14 @@ def detect_layout_cv(image_path: str | Path) -> List[Dict[str, Any]]:
 def run_layout_ocr(
     image_path: str | Path,
     tsv_output_path: str | Path,
+    layout_vis_path: str | Path | None = None,
+    layout_json_path: str | Path | None = None,
     psm: int = 6,
     oem: int = 1,
 ) -> dict:
     """
-    Run OpenCV-based layout detection, then OCR each region with Tesseract.
-    Produces word-level rows aligned to the original page coordinates.
+    Run OpenCV-based layout detection, then a single-page OCR with Tesseract.
+    Words are annotated with the layout category of the region they fall into.
     """
     check_tesseract()
 
@@ -191,58 +213,72 @@ def run_layout_ocr(
     tsv_output_path = Path(tsv_output_path)
     ensure_dir(tsv_output_path.parent)
 
-    img = Image.open(image_path).convert("RGB")
-    layout_blocks = detect_layout_cv(image_path)
+    img, gray, _scale = load_image_with_gray(image_path)
+    layout_blocks = detect_layout_cv(gray)
 
     # If segmentation fails, fall back to plain OCR on the whole page.
     if not layout_blocks:
         return run_ocr(image_path, tsv_output_path, psm=psm, oem=oem)
 
     rows: List[Dict[str, Any]] = []
-    config = f"--psm {psm} --oem {oem}"
+    config = f"--dpi 300 --psm {psm} --oem {oem} -l eng"
 
-    for layout_block in layout_blocks:
-        block_num = layout_block["block_num"]
-        x1 = layout_block["bbox"]["left"]
-        y1 = layout_block["bbox"]["top"]
-        w = layout_block["bbox"]["width"]
-        h = layout_block["bbox"]["height"]
-        x2 = x1 + w
-        y2 = y1 + h
+    data = pytesseract.image_to_data(img, config=config, output_type=Output.DICT)
+    for i in range(len(data["text"])):
+        text = (data["text"][i] or "").strip()
+        if not text:
+            continue
+        conf_raw = data["conf"][i]
+        try:
+            conf = float(conf_raw) if conf_raw != "-1" else None
+        except ValueError:
+            conf = None
 
-        crop = img.crop((x1, y1, x2, y2))
-        data = pytesseract.image_to_data(crop, config=config, output_type=Output.DICT)
+        left = int(data["left"][i])
+        top = int(data["top"][i])
+        width = int(data["width"][i])
+        height = int(data["height"][i])
+        cx = left + width / 2
+        cy = top + height / 2
 
-        for i in range(len(data["text"])):
-            text = (data["text"][i] or "").strip()
-            if not text:
-                continue
-            conf_raw = data["conf"][i]
-            try:
-                conf = float(conf_raw) if conf_raw != "-1" else None
-            except ValueError:
-                conf = None
+        # Find layout block containing the word center.
+        layout_cat = None
+        layout_score = None
+        for lb in layout_blocks:
+            bx = lb["bbox"]["left"]
+            by = lb["bbox"]["top"]
+            bw = lb["bbox"]["width"]
+            bh = lb["bbox"]["height"]
+            if bx <= cx <= bx + bw and by <= cy <= by + bh:
+                layout_cat = lb.get("category")
+                layout_score = lb.get("score")
+                break
 
-            rows.append(
-                {
-                    "level": int(data["level"][i]),
-                    "page_num": 1,
-                    "block_num": block_num,
-                    "par_num": int(data.get("par_num", [1])[i]) if isinstance(data.get("par_num"), list) else 1,
-                    "line_num": int(data["line_num"][i]),
-                    "word_num": int(data["word_num"][i]),
-                    "left": x1 + int(data["left"][i]),
-                    "top": y1 + int(data["top"][i]),
-                    "width": int(data["width"][i]),
-                    "height": int(data["height"][i]),
-                    "conf": conf,
-                    "text": text,
-                    "layout_category": layout_block.get("category"),
-                    "layout_score": layout_block.get("score"),
-                }
-            )
+        rows.append(
+            {
+                "level": int(data["level"][i]),
+                "page_num": 1,
+                "block_num": int(data.get("block_num", [i + 1])[i]) if isinstance(data.get("block_num"), list) else int(data.get("block_num", 0) or 0),
+                "par_num": int(data.get("par_num", [1])[i]) if isinstance(data.get("par_num"), list) else 1,
+                "line_num": int(data["line_num"][i]),
+                "word_num": int(data["word_num"][i]),
+                "left": left,
+                "top": top,
+                "width": width,
+                "height": height,
+                "conf": conf,
+                "text": text,
+                "layout_category": layout_cat,
+                "layout_score": layout_score,
+            }
+        )
 
     _write_rows_tsv(rows, tsv_output_path)
+
+    if layout_vis_path:
+        _write_layout_visualization(img, layout_blocks, Path(layout_vis_path))
+    if layout_json_path:
+        _write_layout_json(image_path, layout_blocks, Path(layout_json_path), img.size)
 
     return {
         "tsv_file": str(tsv_output_path),
@@ -296,9 +332,63 @@ def _write_rows_tsv(rows: List[Dict[str, Any]], tsv_output_path: Path) -> None:
     tsv_output_path.write_text("\n".join(lines), encoding="utf-8")
 
 
+def _write_layout_visualization(
+    image: Image.Image, layout_blocks: List[Dict[str, Any]], layout_vis_path: Path
+) -> None:
+    """Save an overlay image showing detected layout regions."""
+    img = cv2.cvtColor(np.array(image), cv2.COLOR_RGB2BGR)
+    ensure_dir(layout_vis_path.parent)
+
+    color_map = {
+        "text": (0, 200, 0),
+        "image": (200, 50, 50),
+    }
+    for block in layout_blocks:
+        x = int(block["bbox"]["left"])
+        y = int(block["bbox"]["top"])
+        w = int(block["bbox"]["width"])
+        h = int(block["bbox"]["height"])
+        label = str(block.get("category") or "region")
+        color = color_map.get(label, (50, 120, 200))
+        cv2.rectangle(img, (x, y), (x + w, y + h), color, 2)
+        cv2.putText(
+            img,
+            label,
+            (x, max(0, y - 5)),
+            cv2.FONT_HERSHEY_SIMPLEX,
+            0.5,
+            color,
+            1,
+            cv2.LINE_AA,
+        )
+
+    cv2.imwrite(str(layout_vis_path), img)
+
+
+def _write_layout_json(
+    image_path: Path,
+    layout_blocks: List[Dict[str, Any]],
+    layout_json_path: Path,
+    image_size: Tuple[int, int],
+) -> None:
+    """Persist layout blocks as a standalone JSON for inspection."""
+    ensure_dir(layout_json_path.parent)
+    width, height = image_size
+
+    payload = {
+        "source_file": str(image_path),
+        "layout_model": "cv-contour-v1",
+        "image_size": {"width": width, "height": height},
+        "blocks": layout_blocks,
+    }
+    layout_json_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+
+
 def run_ocr_auto(
     image_path: str | Path,
     tsv_output_path: str | Path,
+    layout_vis_path: str | Path | None = None,
+    layout_json_path: str | Path | None = None,
     prefer_layout: bool = True,
 ) -> dict:
     """
@@ -306,7 +396,12 @@ def run_ocr_auto(
     """
     if prefer_layout:
         try:
-            return run_layout_ocr(image_path, tsv_output_path)
+            return run_layout_ocr(
+                image_path,
+                tsv_output_path,
+                layout_vis_path=layout_vis_path,
+                layout_json_path=layout_json_path,
+            )
         except Exception as exc:
             print(f"[warn] LayoutParser unavailable or failed ({exc}); falling back to Tesseract-only OCR.")
     return run_ocr(image_path, tsv_output_path)

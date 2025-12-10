@@ -14,6 +14,17 @@ Feel free to add subfolders under `scans/` (e.g., `scans/processed/`) if your wo
 ## Setup note for LayoutParser
 - Layout detection now uses a lightweight OpenCV segmenter surfaced through LayoutParser data structures—no Detectron2 required. Requirements are pinned to torch 2.2.0 / torchvision 0.17.0 for compatibility, but the pipeline runs end-to-end even if Detectron2 is unavailable on Windows.
 
+### Intermediate artifacts to inspect
+- Preprocessed images: `outputs/intermediate/preprocessed/*-preprocessed.png`
+- OCR TSV: `outputs/intermediate/tsv/*-ocr.tsv`
+- Layout overlays (segmentation before OCR): `outputs/intermediate/layout/*-layout.png`
+- Layout JSON (regions only): `outputs/intermediate/layout/*-layout.json`
+
+### OCR defaults (tuned for accuracy)
+- Images are downscaled to a max dimension of ~3200px before OCR to keep Tesseract performant and consistent.
+- Tesseract runs with `--dpi 300 --psm 6 (layout path uses 6) / 4 (plain path) --oem 1 -l eng` and uses the best available English models if installed.
+- Deskew is computed from a binary map but applied to a denoised grayscale image, with angles clamped to ±15° to avoid accidental 90° rotations.
+
 ## Core Task
 Build an automated pipeline (language and tooling are your choice) that:
 1. Preprocesses the provided scans (deskewing, denoising, segmentation, etc.).

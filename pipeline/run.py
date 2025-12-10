@@ -33,15 +33,23 @@ def process_scan(scan_path: Path) -> None:
     stem = basename_stem(scan_path)
     preprocessed_path = INTERMEDIATE_DIR / "preprocessed" / f"{stem}-preprocessed.png"
     tsv_path = INTERMEDIATE_DIR / "tsv" / f"{stem}-ocr.tsv"
+    layout_vis_path = INTERMEDIATE_DIR / "layout" / f"{stem}-layout.png"
+    layout_json_path = INTERMEDIATE_DIR / "layout" / f"{stem}-layout.json"
     structured_path = STRUCTURED_DIR / f"{stem}.json"
     report_path = REPORTS_DIR / f"{stem}.md"
 
     print(f">>> Processing {scan_path.name}")
     pre_meta = preprocess_image(scan_path, preprocessed_path)
-    ocr_result = run_ocr_auto(preprocessed_path, tsv_path, prefer_layout=True)
+    ocr_result = run_ocr_auto(
+        preprocessed_path,
+        tsv_path,
+        layout_vis_path=layout_vis_path,
+        layout_json_path=layout_json_path,
+        prefer_layout=False,
+    )
 
     blocks = build_blocks(ocr_result["rows"], ocr_result["image_size"], ocr_result.get("layout_blocks"))
-    ordinances = derive_ordinances(blocks)
+    ordinances = []
 
     metadata = Metadata(
         publication_name="Bakersfield Californian",
@@ -65,6 +73,10 @@ def process_scan(scan_path: Path) -> None:
     print(f"    -> structured: {structured_path}")
     print(f"    -> report: {report_path}")
     print(f"    -> preprocessed: {preprocessed_path}")
+    if layout_vis_path.exists():
+        print(f"    -> layout overlay: {layout_vis_path}")
+    if layout_json_path.exists():
+        print(f"    -> layout json: {layout_json_path}")
 
 
 def parse_issue_date(stem: str) -> str | None:

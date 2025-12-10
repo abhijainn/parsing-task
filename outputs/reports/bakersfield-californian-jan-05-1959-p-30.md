@@ -4,24 +4,21 @@
 - Publication: Bakersfield Californian
 - Issue date: 1959-01-05
 - Page number: 30
-- Deskew angle: 0.5052407383918762
+- Deskew angle: 0.0
 
 ## Blocks
 - Total blocks: 53
-- Role counts: {'text': 42, 'title': 8, 'penalty': 3}
-- Layout categories: {'image': 53}
-- Average OCR confidence: 43.02
-- Low-confidence blocks (<50): 37
+- Role counts: {'text': 37, 'penalty': 5, 'title': 7, 'section': 4}
+- Layout categories: {None: 53}
+- Average OCR confidence: 73.58
+- Low-confidence blocks (<50): 5
 
 ## Ordinance Extraction
-- Ordinances detected: 1
-  - [0] Title: DAANROD:
-    Sections captured: 0
-    Penalties captured: 3
+- Ordinances detected: 0
 
 ## Low-confidence block snippets
-- OO) DAWEAN THEATRE | | or : * ery Sere nnn rn 4 . LL Pierce Road and Highway 99 : i COLOR by DELUXE. Ber 8S ‘ : NOW SHOWING «A SHOW TIME: 6:30 P.M. 4 | RS SF an wR i bets GARY FRED ~ | ary “4h DYNAMAT (conf=39.704280155642024)
-- Wy (conf=1.0)
-- ON creer ca AC ES CT ES IE a (conf=19.11111111111111)
-- G (conf=36.0)
-- eed (conf=24.0)
+- ee ee ee eee ee) (conf=27.2)
+- ‘St. + Phone FA, 3-7511 (conf=39.4)
+- Do “= KERHIN MATHEHS (conf=46.25)
+- 1201 E. Truxtun (conf=48.333333333333336)
+- FA 23611 (conf=42.5)

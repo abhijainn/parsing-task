@@ -9,8 +9,8 @@ from .utils import ensure_dir
 
 def preprocess_image(input_path: str | Path, output_path: str | Path) -> dict:
     """
-    Light preprocessing: grayscale, denoise, adaptive threshold, deskew.
-    Saves the deskewed binary image to output_path.
+    Light preprocessing: grayscale + denoise + contrast normalization.
+    Saves the cleaned grayscale image to output_path.
     """
     input_path = Path(input_path)
     output_path = Path(output_path)
@@ -22,25 +22,23 @@ def preprocess_image(input_path: str | Path, output_path: str | Path) -> dict:
 
     gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
     denoised = cv2.medianBlur(gray, 3)
-    binary = cv2.adaptiveThreshold(
-        denoised, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C, cv2.THRESH_BINARY, 31, 15
-    )
 
-    angle = compute_skew_angle(binary)
-    rotated = rotate_image(binary, angle)
+    # Gentle contrast boost to help OCR without hard thresholding.
+    clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8))
+    enhanced = clahe.apply(denoised)
 
-    cv2.imwrite(str(output_path), rotated)
+    cv2.imwrite(str(output_path), enhanced)
 
     return {
         "input_file": str(input_path),
         "output_file": str(output_path),
         "original_shape": image.shape[:2],
-        "deskew_angle_degrees": float(angle),
+        "deskew_angle_degrees": 0.0,
+        "deskew_angle_raw": 0.0,
         "steps": [
             "grayscale",
             "median_blur",
-            "adaptive_threshold",
-            "deskew",
+            "clahe",
         ],
     }
 
